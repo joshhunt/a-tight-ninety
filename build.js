@@ -72,7 +72,6 @@ const html = `<!doctype html>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Browse well-rated films under ${limit} minutes released in the US, UK or Australia.">
   <title>A Tight Ninety — Good films under ${limit} minutes</title>
-  <link rel="icon" href="dash.svg">
   <link rel="preload" href="anton.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script src="browse.js" defer></script>
@@ -81,8 +80,8 @@ const html = `<!doctype html>
   <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${Object.entries(icons).map(([key, path]) => `<g id="${key}">${path}</g>`).join('')}</defs></svg>
   <header>
     <div class="brand">
-      <img src="dash.svg" width="170" height="130" alt="">
-      <div><h1>A Tight Ninety</h1><p>Good films under ${limit} minutes.</p></div>
+      <h1>A Tight Ninety</h1>
+      <p>Good films under ${limit} minutes.</p>
     </div>
     <nav><button popovertarget="about">About</button><button class="action" id="surprise" hidden>${icon('shuffle')}Surprise me</button></nav>
   </header>
