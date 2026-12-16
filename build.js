@@ -8,6 +8,7 @@ const genres = [...new Set(films.flatMap(f => f.genres))].sort();
 const lb = 'https://letterboxd.com';
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const icons = {
+  info: '<circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.5v.1"/>',
   shuffle: '<path d="M3 6h2c6 0 8 12 14 12h2m-4-4 4 4-4 4M3 18h2c2 0 3-1 4.5-3m5-6C16 7 17 6 19 6h2m-4-4 4 4-4 4"/>',
   chevron: '<path d="m6 9 6 6 6-6"/>',
   grid: '<g fill="currentColor" stroke="none"><rect x="2" y="2" width="8.5" height="8.5" rx="1.5"/><rect x="13.5" y="2" width="8.5" height="8.5" rx="1.5"/><rect x="2" y="13.5" width="8.5" height="8.5" rx="1.5"/><rect x="13.5" y="13.5" width="8.5" height="8.5" rx="1.5"/></g>',
@@ -83,7 +84,10 @@ const html = `<!doctype html>
       <h1>A Tight Ninety</h1>
       <p>Good films under ${limit} minutes.</p>
     </div>
-    <nav><button popovertarget="about">About</button><button class="action" id="surprise" hidden>${icon('shuffle')}Surprise me</button></nav>
+    <nav>
+      <button popovertarget="about">${icon('info')}<span>About</span></button>
+      <button class="action" id="surprise" hidden>${icon('shuffle')}<span>Surprise me</span></button>
+    </nav>
   </header>
   <main>
     <form class="toolbar" aria-label="Browse films">
