@@ -100,7 +100,7 @@ function page(films, isTmdb) {
     <nav class="catalogues" aria-label="Film catalogue">
       <a href="./" ${isTmdb ? '' : 'aria-current="page"'}>Letterboxd picks</a>
       <a href="tmdb.html" ${isTmdb ? 'aria-current="page"' : ''}>TMDB</a>
-      <small>${films.length} films · Ratings out of ${isTmdb ? 10 : 5}</small>
+      <small>${films.length} films<span>Ratings out of ${isTmdb ? 10 : 5}</span></small>
     </nav>
     <form class="toolbar" aria-label="Browse films">
       <div class="filters" hidden>
