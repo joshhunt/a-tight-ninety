@@ -100,7 +100,7 @@ function page(films) {
       <div class="filters" hidden>
         <label><select name="genre" aria-label="Genre"><option value="">All genres</option>${genres.map(g => `<option>${escape(g)}</option>`).join('')}</select>${icon('chevron')}</label>
         <label><select name="runtime" aria-label="Runtime">
-          ${[90, defaultLimit, maxMinutes].map(n => `<option value="${n}"${n === defaultLimit ? ' selected' : ''}>Under ${n} min</option>`).join('')}
+          ${[90, defaultLimit, 110, maxMinutes].map(n => `<option value="${n}"${n === defaultLimit ? ' selected' : ''}>Under ${n} min</option>`).join('')}
         </select>${icon('chevron')}</label>
       </div>
       <label class="sorting" hidden><select name="sort" aria-label="Sort by"><option value="popular">Most popular</option><option value="release">Newest first</option><option value="rating">Highest rated</option><option value="minutes">Shortest first</option></select>${icon('chevron')}</label>
@@ -116,7 +116,7 @@ function page(films) {
   <section id="about" popover role="dialog" aria-labelledby="about-title">
     ${close('about')}
     <h2 id="about-title">About A Tight Ninety</h2>
-    <p>We start with films under ${defaultLimit} minutes. You can also browse films under 90 or under ${maxMinutes} minutes.</p>
+    <p>We start with films under ${defaultLimit} minutes. You can adjust the runtime filter in 10-minute steps from 90 to ${maxMinutes} minutes.</p>
     <p>We look through the diaries and lists of ${members.length} Letterboxd members. To join the catalogue, a film needs an average of at least ${minimumRating} out of 5 from ${minimumVotes} or more ratings.</p>
     <p>We use the first theatrical release anywhere in the world, including limited runs. If Letterboxd lists no theatrical date, we use the first digital release. Festival premieres don’t count.</p>
     <h3>On Letterboxd</h3>
