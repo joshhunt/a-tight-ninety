@@ -9,14 +9,12 @@ const empty = document.querySelector('#empty');
 
 function filter() {
   const limit = Number(runtime.value);
-  const inclusive = runtime.selectedOptions[0].hasAttribute('data-inclusive');
-  const max = inclusive ? limit : limit - 1;
-  document.querySelector('#duration').textContent = `${inclusive ? 'up to' : 'under'} ${limit} minutes`;
+  document.querySelector('#duration').textContent = `under ${limit} minutes`;
   let any = false;
   for (const { year, popular } of groups) {
     let matches = false;
     for (const item of popular) {
-      item.hidden = Number(item.dataset.minutes) > max ||
+      item.hidden = Number(item.dataset.minutes) >= limit ||
         (genre.value !== '' && !item.dataset.genres.split(',').includes(genre.value));
       if (!item.hidden) matches = true;
     }

@@ -3,7 +3,7 @@ import { defaultLimit, maxMinutes, members, minimumRating, minimumVotes } from '
 
 async function listings(path) {
   const catalogue = JSON.parse(await readFile(path, 'utf8'));
-  return catalogue.filter(film => !film.genres.includes('Documentary'));
+  return catalogue.filter(film => film.minutes < maxMinutes && !film.genres.includes('Documentary'));
 }
 
 const films = await listings('data/films.json');
@@ -78,7 +78,7 @@ function page(films) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Browse well-rated films from around the world, from one to two hours long.">
-  <title>A Tight Ninety — Good films in two hours or less</title>
+  <title>A Tight Ninety — Good films under two hours</title>
   <link rel="preload" href="anton.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script src="browse.js" defer></script>
@@ -100,8 +100,7 @@ function page(films) {
       <div class="filters" hidden>
         <label><select name="genre" aria-label="Genre"><option value="">All genres</option>${genres.map(g => `<option>${escape(g)}</option>`).join('')}</select>${icon('chevron')}</label>
         <label><select name="runtime" aria-label="Runtime">
-          ${[80, 85, 90, 95, defaultLimit, 105, 110, 115].map(n => `<option value="${n}"${n === defaultLimit ? ' selected' : ''}>Under ${n} min</option>`).join('')}
-          <option value="${maxMinutes}" data-inclusive>Up to ${maxMinutes} min</option>
+          ${[90, defaultLimit, maxMinutes].map(n => `<option value="${n}"${n === defaultLimit ? ' selected' : ''}>Under ${n} min</option>`).join('')}
         </select>${icon('chevron')}</label>
       </div>
       <label class="sorting" hidden><select name="sort" aria-label="Sort by"><option value="popular">Most popular</option><option value="release">Newest first</option><option value="rating">Highest rated</option><option value="minutes">Shortest first</option></select>${icon('chevron')}</label>
@@ -117,7 +116,7 @@ function page(films) {
   <section id="about" popover role="dialog" aria-labelledby="about-title">
     ${close('about')}
     <h2 id="about-title">About A Tight Ninety</h2>
-    <p>We start with films under ${defaultLimit} minutes. The runtime filter goes up to ${maxMinutes} minutes, including films exactly two hours long.</p>
+    <p>We start with films under ${defaultLimit} minutes. You can also browse films under 90 or under ${maxMinutes} minutes.</p>
     <p>We look through the diaries and lists of ${members.length} Letterboxd members. To join the catalogue, a film needs an average of at least ${minimumRating} out of 5 from ${minimumVotes} or more ratings.</p>
     <p>We use the first theatrical release anywhere in the world, including limited runs. If Letterboxd lists no theatrical date, we use the first digital release. Festival premieres don’t count.</p>
     <h3>On Letterboxd</h3>

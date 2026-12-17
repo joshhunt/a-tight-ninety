@@ -68,7 +68,7 @@ async function movie(slug) {
   if (data['@type'] !== 'Movie') throw new Error(`Missing movie metadata: ${slug}`);
   const duration = data.duration?.match(/^PT(?:(\d+)H)?(?:(\d+)M)?$/);
   const minutes = Number(duration?.[1] || 0) * 60 + Number(duration?.[2] || 0);
-  if (minutes < 60 || minutes > maxMinutes) return;
+  if (minutes < 60 || minutes >= maxMinutes) return;
   const release = firstRelease($);
   if (!release || !data.aggregateRating || !data.image || !data.description || !data.genre?.length) return;
   return {

@@ -15,6 +15,6 @@ export function isRecent(film, today) {
 }
 
 export function eligible(film, today) {
-  return isRecent(film, today) && film.minutes >= 60 && film.minutes <= maxMinutes &&
+  return isRecent(film, today) && film.minutes >= 60 && film.minutes < maxMinutes &&
     film.rating >= minimumRating && film.votes >= minimumVotes;
 }
