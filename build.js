@@ -122,7 +122,7 @@ function page(films, isTmdb) {
     <h2 id="about-title">About A Tight Ninety</h2>
     <p>Looking for something good that won’t take up the whole evening? Every film here runs at least an hour and less than ${limit} minutes.</p>
     ${isTmdb ? `<p>This catalogue searches TMDB directly, beyond the Letterboxd picks. Films need an average of at least ${tmdbRating} out of 10 from ${tmdbVotes} or more ratings when added.</p>` :
-    `<p>We look through the diaries and lists of seven Letterboxd members. To join the catalogue, a film needs an average of at least ${minimumRating} out of 5 from ${minimumVotes} or more ratings.</p>`}
+    `<p>We look through the diaries and lists of ${members.length} Letterboxd members. To join the catalogue, a film needs an average of at least ${minimumRating} out of 5 from ${minimumVotes} or more ratings.</p>`}
     <p>Every pick stays in the catalogue, grouped by its first cinema or digital release in the US, UK or Australia. Festival screenings don’t count.</p>
     ${isTmdb ? `<footer>${credit}</footer>` : `<h3>On Letterboxd</h3>
     <div class="members">${members.map(user => `<a href="${lb}/${user}/">@${user}</a>`).join(' ')}</div>`}

@@ -1,6 +1,7 @@
 export const members = [
   'davidehrlich', 'grifflightning', 'flophousecat', 'dankmccoy',
   'colonelmortimer', 'davidlsims', '_joshhunt',
+  'demiadejuyigbe', 'jbouie', 'tvaziri',
 ];
 export const limit = 100;
 export const minimumRating = 3.25;
