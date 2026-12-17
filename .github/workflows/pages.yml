@@ -28,16 +28,11 @@ jobs:
       - name: Refresh Letterboxd
         if: github.event_name != 'push'
         run: npm run refresh
-      - name: Refresh TMDB
-        if: github.event_name != 'push'
-        env:
-          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
-        run: npm run refresh:tmdb
       - run: npm run build
       - name: Save catalogue and pending discoveries
         if: github.event_name != 'push'
         run: |
-          git add -- data/films.json data/candidates.json data/tmdb.json data/posters
+          git add -- data/films.json data/candidates.json data/posters
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

@@ -5,7 +5,6 @@
   "engines": { "node": ">=22.12" },
   "scripts": {
     "refresh": "node refresh.js",
-    "refresh:tmdb": "node tmdb.js",
     "build": "node build.js",
     "start": "npm run build && serve dist -l tcp://127.0.0.1:4173 --no-clipboard"
   },
