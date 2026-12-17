@@ -1,5 +1,5 @@
 import { copyFile, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
-import { limit, members, minimumRating, minimumVotes } from './selection.js';
+import { defaultLimit, maxMinutes, members, minimumRating, minimumVotes } from './selection.js';
 
 async function listings(path) {
   const catalogue = JSON.parse(await readFile(path, 'utf8'));
@@ -36,7 +36,7 @@ function stats(f) {
   return `<span class="stats"><span class="minutes">${icon('clock')}${f.minutes} min</span><span class="dot">·</span>${f.release.slice(0, 4)}<span class="rating" title="${scale}">${icon('star')}${score.format(f.rating)}</span></span>`;
 }
 function tile(f, lazy) {
-  return `<li data-genres="${escape(f.genres.join(','))}" data-minutes="${f.minutes}" data-rating="${f.rating}" data-release="${f.release}">
+  return `<li ${f.minutes >= defaultLimit ? 'hidden ' : ''}data-genres="${escape(f.genres.join(','))}" data-minutes="${f.minutes}" data-rating="${f.rating}" data-release="${f.release}">
     <button class="film" popovertarget="film-${f.slug}">
       ${poster(f, lazy)}
       <span class="caption"><strong>${escape(f.title)}</strong>${stats(f)}<span class="summary">${escape(f.synopsis)}</span></span>
@@ -67,9 +67,9 @@ function page(films) {
   const genres = [...new Set(films.flatMap(f => f.genres))].sort();
   const sections = Object.keys(years).sort().reverse().map((year, index) => {
     const group = years[year].sort((a, b) => b.votes - a.votes);
-    return `<section class="year" aria-labelledby="year-${year}">
+    return `<section class="year" ${group.every(f => f.minutes >= defaultLimit) ? 'hidden ' : ''}aria-labelledby="year-${year}">
       <h2 id="year-${year}">${year}</h2>
-      <ul>${group.map((film, i) => tile(film, index > 0 || i >= 5)).join('\n')}</ul>
+      <ul>${group.map((film, i) => tile(film, film.minutes >= defaultLimit || index > 0 || i >= 5)).join('\n')}</ul>
     </section>`;
   });
   return `<!doctype html>
@@ -77,8 +77,8 @@ function page(films) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Browse well-rated films under ${limit} minutes released in the US, UK or Australia.">
-  <title>A Tight Ninety — Good films under ${limit} minutes</title>
+  <meta name="description" content="Browse well-rated films from around the world, from one to two hours long.">
+  <title>A Tight Ninety — Good films in two hours or less</title>
   <link rel="preload" href="anton.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script src="browse.js" defer></script>
@@ -88,7 +88,7 @@ function page(films) {
   <header>
     <div class="brand">
       <h1>A Tight Ninety</h1>
-      <p>Good films under ${limit} minutes.</p>
+      <p>Good films <span id="duration">under ${defaultLimit} minutes</span>.</p>
     </div>
     <nav>
       <button popovertarget="about">${icon('info')}<span>About</span></button>
@@ -99,7 +99,10 @@ function page(films) {
     <form class="toolbar" aria-label="Browse films">
       <div class="filters" hidden>
         <label><select name="genre" aria-label="Genre"><option value="">All genres</option>${genres.map(g => `<option>${escape(g)}</option>`).join('')}</select>${icon('chevron')}</label>
-        <label><select name="runtime" aria-label="Runtime">${[limit, 95, 90, 85, 80].filter(n => films.some(f => f.minutes < n)).map(n => `<option value="${n}">Under ${n} min</option>`).join('')}</select>${icon('chevron')}</label>
+        <label><select name="runtime" aria-label="Runtime">
+          ${[80, 85, 90, 95, defaultLimit, 105, 110, 115].map(n => `<option value="${n}"${n === defaultLimit ? ' selected' : ''}>Under ${n} min</option>`).join('')}
+          <option value="${maxMinutes}" data-inclusive>Up to ${maxMinutes} min</option>
+        </select>${icon('chevron')}</label>
       </div>
       <label class="sorting" hidden><select name="sort" aria-label="Sort by"><option value="popular">Most popular</option><option value="release">Newest first</option><option value="rating">Highest rated</option><option value="minutes">Shortest first</option></select>${icon('chevron')}</label>
       <div class="views" role="group" aria-label="View">
@@ -114,9 +117,9 @@ function page(films) {
   <section id="about" popover role="dialog" aria-labelledby="about-title">
     ${close('about')}
     <h2 id="about-title">About A Tight Ninety</h2>
-    <p>Looking for something good that won’t take up the whole evening? Every film here runs at least an hour and less than ${limit} minutes.</p>
+    <p>We start with films under ${defaultLimit} minutes. The runtime filter goes up to ${maxMinutes} minutes, including films exactly two hours long.</p>
     <p>We look through the diaries and lists of ${members.length} Letterboxd members. To join the catalogue, a film needs an average of at least ${minimumRating} out of 5 from ${minimumVotes} or more ratings.</p>
-    <p>Every pick stays in the catalogue, grouped by its first cinema or digital release in the US, UK or Australia. Festival screenings don’t count.</p>
+    <p>We use the first theatrical release anywhere in the world, including limited runs. If Letterboxd lists no theatrical date, we use the first digital release. Festival premieres don’t count.</p>
     <h3>On Letterboxd</h3>
     <div class="members">${members.map(user => `<a href="${lb}/${user}/">@${user}</a>`).join(' ')}</div>
   </section>

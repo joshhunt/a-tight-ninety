@@ -2,7 +2,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { setTimeout as delay } from 'node:timers/promises';
 import { load } from 'cheerio';
 import sharp from 'sharp';
-import { members, regions, day, eligible, isRecent, limit } from './selection.js';
+import { members, day, eligible, isRecent, maxMinutes } from './selection.js';
 
 const base = 'https://letterboxd.com';
 const now = Date.now();
@@ -45,16 +45,20 @@ async function list(path) {
 }
 
 function firstRelease($) {
-  const dates = [];
+  let theatrical = Infinity;
+  let digital = Infinity;
   for (const group of $('#tab-panel-releases-by-date .release-table-title')) {
-    if (!['Theatrical', 'Theatrical limited', 'Digital'].includes($(group).text().trim())) continue;
-    for (const row of $(group).next().children('.listitem')) {
-      if ($(row).find('.name').toArray().some(el => regions.includes($(el).text().trim()))) {
-        dates.push(Date.parse($(row).find('h5.date').text().trim() + ' UTC'));
-      }
+    const type = $(group).text().trim();
+    if (!['Theatrical', 'Theatrical limited', 'Digital'].includes(type)) continue;
+    for (const date of $(group).next().find('h5.date')) {
+      const time = Date.parse($(date).text().trim() + ' UTC');
+      if (!Number.isFinite(time)) continue;
+      if (type === 'Digital') digital = Math.min(digital, time);
+      else theatrical = Math.min(theatrical, time);
     }
   }
-  if (dates.length) return new Date(Math.min(...dates)).toISOString().slice(0, 10);
+  const first = theatrical === Infinity ? digital : theatrical;
+  if (first !== Infinity) return new Date(first).toISOString().slice(0, 10);
 }
 
 async function movie(slug) {
@@ -64,7 +68,7 @@ async function movie(slug) {
   if (data['@type'] !== 'Movie') throw new Error(`Missing movie metadata: ${slug}`);
   const duration = data.duration?.match(/^PT(?:(\d+)H)?(?:(\d+)M)?$/);
   const minutes = Number(duration?.[1] || 0) * 60 + Number(duration?.[2] || 0);
-  if (minutes < 60 || minutes >= limit) return;
+  if (minutes < 60 || minutes > maxMinutes) return;
   const release = firstRelease($);
   if (!release || !data.aggregateRating || !data.image || !data.description || !data.genre?.length) return;
   return {

@@ -9,11 +9,14 @@ const empty = document.querySelector('#empty');
 
 function filter() {
   const limit = Number(runtime.value);
+  const inclusive = runtime.selectedOptions[0].hasAttribute('data-inclusive');
+  const max = inclusive ? limit : limit - 1;
+  document.querySelector('#duration').textContent = `${inclusive ? 'up to' : 'under'} ${limit} minutes`;
   let any = false;
   for (const { year, popular } of groups) {
     let matches = false;
     for (const item of popular) {
-      item.hidden = Number(item.dataset.minutes) >= limit ||
+      item.hidden = Number(item.dataset.minutes) > max ||
         (genre.value !== '' && !item.dataset.genres.split(',').includes(genre.value));
       if (!item.hidden) matches = true;
     }
@@ -38,7 +41,8 @@ function order() {
 genre.onchange = runtime.onchange = filter;
 sort.onchange = order;
 empty.querySelector('button').onclick = () => {
-  genre.selectedIndex = runtime.selectedIndex = 0;
+  genre.selectedIndex = 0;
+  runtime.value = runtime.querySelector('[selected]').value;
   filter();
   genre.focus();
 };

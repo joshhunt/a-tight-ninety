@@ -3,10 +3,10 @@ export const members = [
   'colonelmortimer', 'davidlsims', '_joshhunt',
   'demiadejuyigbe', 'jbouie', 'tvaziri',
 ];
-export const limit = 100;
+export const defaultLimit = 100;
+export const maxMinutes = 120;
 export const minimumRating = 3.25;
 export const minimumVotes = 500;
-export const regions = ['USA', 'UK', 'Australia'];
 export const day = 86_400_000;
 
 export function isRecent(film, today) {
@@ -15,6 +15,6 @@ export function isRecent(film, today) {
 }
 
 export function eligible(film, today) {
-  return isRecent(film, today) && film.minutes >= 60 && film.minutes < limit &&
+  return isRecent(film, today) && film.minutes >= 60 && film.minutes <= maxMinutes &&
     film.rating >= minimumRating && film.votes >= minimumVotes;
 }
