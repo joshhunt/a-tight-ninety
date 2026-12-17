@@ -2,7 +2,9 @@
   "name": "a-tight-ninety",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.12" },
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
     "refresh": "node refresh.js",
     "build": "node build.js",
@@ -10,6 +12,7 @@
   },
   "devDependencies": {
     "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.2",
     "@fontsource/anton": "^5.3.1",
     "cheerio": "^1.2.0",
     "serve": "^14.2.5",

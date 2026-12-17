@@ -135,7 +135,7 @@ function page(films) {
 await mkdir('dist/posters', { recursive: true });
 await cp('public', 'dist', { recursive: true });
 await cp('data/posters', 'dist/posters', { recursive: true });
-for (const [name, pkg, weight] of [['anton', '@fontsource', '400'], ['dm-sans', '@fontsource-variable', 'wght']]) {
+for (const [name, pkg, weight] of [['anton', '@fontsource', '400'], ['dm-sans', '@fontsource-variable', 'wght'], ['inter', '@fontsource-variable', 'wght']]) {
   const dir = `node_modules/${pkg}/${name}`;
   await copyFile(`${dir}/files/${name}-latin-${weight}-normal.woff2`, `dist/${name}.woff2`);
   await copyFile(`${dir}/LICENSE`, `dist/${name}-license.txt`);

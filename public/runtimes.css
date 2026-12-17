@@ -1,15 +1,22 @@
+@font-face {
+  font-family: Inter;
+  src: url(inter.woff2) format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root { font-family: Inter, sans-serif; font-variant-numeric: tabular-nums; }
 body { --long: #ff8970; --mid: #575b64; }
 header { padding: 24px 0; font-weight: 600; }
 header a { text-decoration: none; }
 .wordmark { font: 34px/1.2 Anton, sans-serif; text-transform: uppercase; transform: skew(-8deg); letter-spacing: -.025em; }
 main { max-width: 900px; margin: clamp(42px, 6vw, 84px) auto; }
-h1 { font: 750 clamp(41px, 6.6vw, 80px)/1.03 'DM Sans', sans-serif; letter-spacing: -.065em; transform: none; text-transform: none; text-wrap: balance; }
+h1 { font: 750 clamp(41px, 6.6vw, 80px)/1.03 Inter, sans-serif; letter-spacing: -.065em; transform: none; text-transform: none; text-wrap: balance; }
 h2 { font-size: clamp(30px, 4vw, 48px); letter-spacing: -.05em; }
 p { max-width: 66ch; font-size: clamp(17px, 1.6vw, 21px); line-height: 1.55; color: #d0d0d4; margin-top: 20px; font-variant-numeric: tabular-nums; }
 .lead { font-size: clamp(19px, 2vw, 25px); max-width: 62ch; letter-spacing: -.015em; }
 .lead b, .lead strong { white-space: nowrap; }
 .lead b { color: var(--ink); }
-.number { font-family: Arial, sans-serif; letter-spacing: normal; white-space: nowrap; }
+.number { letter-spacing: normal; white-space: nowrap; }
 .number.padded { display: inline-block; width: 2ch; text-align: right; }
 strong, .topMedian { color: var(--gold); }
 .tenMedian { color: #76d8e8; }
@@ -39,7 +46,6 @@ figcaption > span:not(.votes, .grosses) { display: block; color: var(--secondary
 .plot { --ranking-progress: 0; }
 main:has([value="grosses"]:checked) .plot { --ranking-progress: 1; }
 .line > * { top: calc(var(--y) * 1%); }
-.line .unavailable { opacity: calc(1 - var(--ranking-progress)); }
 /* Rotate a fixed-width stroke rather than measuring thickness vertically. */
 .stroke {
   position: absolute;
@@ -55,12 +61,11 @@ main:has([value="grosses"]:checked) .plot { --ranking-progress: 1; }
 .line i { width: 10px; height: 10px; margin-left: -5px; background: currentColor; border-radius: 50%; pointer-events: auto; }
 .line b { left: calc(100% + 13px); white-space: nowrap; }
 .line i > span { display: none; }
-.line i:hover > span { display: block; position: absolute; bottom: 14px; left: -32px; background: var(--page); white-space: nowrap; font: 14px 'DM Sans', sans-serif; padding: 4px; }
+.line i:hover > span { display: block; position: absolute; bottom: 14px; left: -32px; background: var(--page); white-space: nowrap; font-size: 14px; font-style: normal; padding: 4px; }
 .period > span, .heatmap td, .seats i { --value: var(--a); --sample: var(--a-ten); }
 main:has([value="grosses"]:checked) :is(.period > span, .heatmap td, .seats i) { --value: var(--b); --sample: var(--b-ten); }
-main:has([value="grosses"]:checked) .unavailable { pointer-events: none; }
-main:has([value="grosses"]:checked) .missing .middle { background: transparent; }
 .heatmap td { --heat: var(--value); }
+.shares:has([value="10"]:checked) .heatmap td { --heat: var(--sample); }
 .seats i { background: var(--value); }
 main:has([value="votes"]:checked) .grosses,
 main:has([value="grosses"]:checked) .votes { display: none; }

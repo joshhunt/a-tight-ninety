@@ -1,52 +1,47 @@
 [
   {
-    "start": 1976,
-    "films": 12116,
+    "start": 1980,
+    "films": 12731,
     "median": 92
   },
   {
-    "start": 1981,
-    "films": 12807,
+    "start": 1985,
+    "films": 13719,
     "median": 92
   },
   {
-    "start": 1986,
-    "films": 13957,
-    "median": 93
-  },
-  {
-    "start": 1991,
-    "films": 12651,
+    "start": 1990,
+    "films": 12871,
     "median": 94
   },
   {
-    "start": 1996,
-    "films": 13765,
+    "start": 1995,
+    "films": 13315,
     "median": 95
   },
   {
-    "start": 2001,
-    "films": 17920,
+    "start": 2000,
+    "films": 16805,
     "median": 95
   },
   {
-    "start": 2006,
-    "films": 27405,
-    "median": 93
-  },
-  {
-    "start": 2011,
-    "films": 39323,
-    "median": 92
-  },
-  {
-    "start": 2016,
-    "films": 46673,
+    "start": 2005,
+    "films": 25148,
     "median": 94
   },
   {
-    "start": 2021,
-    "films": 52610,
-    "median": 96
+    "start": 2010,
+    "films": 36934,
+    "median": 92
+  },
+  {
+    "start": 2015,
+    "films": 47544,
+    "median": 94
+  },
+  {
+    "start": 2020,
+    "films": 49701,
+    "median": 95
   }
 ]
