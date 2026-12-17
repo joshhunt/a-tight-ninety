@@ -1,1 +1,3354 @@
-[]
+[
+  {
+    "id": 1226863,
+    "slug": "tmdb-1226863",
+    "title": "The Super Mario Galaxy Movie",
+    "release": "2026-04-01",
+    "minutes": 98,
+    "rating": 8.147,
+    "votes": 4076,
+    "genres": [
+      "Family",
+      "Comedy",
+      "Adventure",
+      "Fantasy",
+      "Animation"
+    ],
+    "synopsis": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.",
+    "director": "Michael Jelenic, Aaron Horvath"
+  },
+  {
+    "id": 803796,
+    "slug": "tmdb-803796",
+    "title": "KPop Demon Hunters",
+    "release": "2025-06-20",
+    "minutes": 96,
+    "rating": 7.948,
+    "votes": 3446,
+    "genres": [
+      "Fantasy",
+      "Music",
+      "Comedy",
+      "Animation"
+    ],
+    "synopsis": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
+    "director": "Chris Appelhans, Maggie Kang"
+  },
+  {
+    "id": 1423191,
+    "slug": "tmdb-1423191",
+    "title": "Resident Evil",
+    "release": "2026-09-17",
+    "minutes": 94,
+    "rating": 7.519,
+    "votes": 2970,
+    "genres": [
+      "Horror",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "synopsis": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+    "director": "Zach Cregger"
+  },
+  {
+    "id": 1084199,
+    "slug": "tmdb-1084199",
+    "title": "Companion",
+    "release": "2025-01-27",
+    "minutes": 97,
+    "rating": 6.986,
+    "votes": 2878,
+    "genres": [
+      "Horror",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "synopsis": "During a weekend getaway at a secluded lakeside estate, a group of friends finds themselves entangled in a web of secrets, deception, and advanced technology. As tensions rise and loyalties are tested, they uncover unsettling truths about themselves and the world around them.",
+    "director": "Drew Hancock"
+  },
+  {
+    "id": 1318447,
+    "slug": "tmdb-1318447",
+    "title": "Apex",
+    "release": "2026-04-24",
+    "minutes": 96,
+    "rating": 6.872,
+    "votes": 2115,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "A grieving woman pushing her limits on a solo adventure in the Australian wild is ensnared in a twisted game with a cunning killer who thinks she's prey.",
+    "director": "Baltasar Kormákur"
+  },
+  {
+    "id": 1007734,
+    "slug": "tmdb-1007734",
+    "title": "Nobody 2",
+    "release": "2025-08-14",
+    "minutes": 89,
+    "rating": 6.893,
+    "votes": 2042,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "synopsis": "Former assassin Hutch Mansell takes his family on a nostalgic vacation to a small-town theme park, only to be pulled back into violence when they clash with a corrupt operator, a crooked sheriff, and a ruthless crime boss.",
+    "director": "Timo Tjahjanto"
+  },
+  {
+    "id": 1241436,
+    "slug": "tmdb-1241436",
+    "title": "Warfare",
+    "release": "2025-04-11",
+    "minutes": 95,
+    "rating": 7.043,
+    "votes": 1762,
+    "genres": [
+      "War",
+      "Action"
+    ],
+    "synopsis": "A platoon of Navy SEALs embarks on a dangerous mission in Ramadi, Iraq, with the chaos and brotherhood of war retold through their memories of the event.",
+    "director": "Ray Mendoza, Alex Garland"
+  },
+  {
+    "id": 980431,
+    "slug": "tmdb-980431",
+    "title": "Avatar Aang: The Last Airbender",
+    "release": "2026-07-24",
+    "minutes": 99,
+    "rating": 8.901,
+    "votes": 1523,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "synopsis": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
+    "director": "Lauren Montgomery"
+  },
+  {
+    "id": 1315772,
+    "slug": "tmdb-1315772",
+    "title": "Minions & Monsters",
+    "release": "2026-06-25",
+    "minutes": 90,
+    "rating": 7.497,
+    "votes": 1470,
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "synopsis": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+    "director": "Pierre Coffin"
+  },
+  {
+    "id": 1376434,
+    "slug": "tmdb-1376434",
+    "title": "Predator: Killer of Killers",
+    "release": "2025-06-06",
+    "minutes": 85,
+    "rating": 7.753,
+    "votes": 1417,
+    "genres": [
+      "Animation",
+      "Action",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "synopsis": "While three of the fiercest warriors in human history—a Viking raider, a ninja in feudal Japan, and a WWII pilot—are killers in their own right, they are merely prey for their new opponent: the ultimate killer of killers.",
+    "director": "Dan Trachtenberg"
+  },
+  {
+    "id": 1011477,
+    "slug": "tmdb-1011477",
+    "title": "Karate Kid: Legends",
+    "release": "2025-05-28",
+    "minutes": 94,
+    "rating": 7,
+    "votes": 1381,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "synopsis": "After a family tragedy, kung fu prodigy Li Fong is uprooted from his home in Beijing and forced to move to New York City with his mother. When a new friend needs his help, Li enters a karate competition – but his skills alone aren't enough. Li's kung fu teacher Mr. Han enlists original Karate Kid Daniel LaRusso for help, and Li learns a new way to fight, merging their two styles into one for the ultimate martial arts showdown.",
+    "director": "Jonathan Entwistle"
+  },
+  {
+    "id": 1122573,
+    "slug": "tmdb-1122573",
+    "title": "In the Grey",
+    "release": "2026-05-14",
+    "minutes": 97,
+    "rating": 7.476,
+    "votes": 1299,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "synopsis": "A covert team of elite operatives are living in the shadows. When a ruthless despot steals a billion-dollar fortune, they're sent to take it back—an impossible heist that erupts into a deadly game of strategy, deception and survival.",
+    "director": "Guy Ritchie"
+  },
+  {
+    "id": 1292695,
+    "slug": "tmdb-1292695",
+    "title": "They Will Kill You",
+    "release": "2026-03-26",
+    "minutes": 94,
+    "rating": 6.862,
+    "votes": 1282,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Horror"
+    ],
+    "synopsis": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult.",
+    "director": "Kirill Sokolov"
+  },
+  {
+    "id": 1022787,
+    "slug": "tmdb-1022787",
+    "title": "Elio",
+    "release": "2025-06-19",
+    "minutes": 98,
+    "rating": 6.911,
+    "votes": 1220,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Science Fiction",
+      "Family",
+      "Comedy"
+    ],
+    "synopsis": "Elio, a space fanatic with an active imagination, finds himself on a cosmic misadventure where he must form new bonds with eccentric alien lifeforms, navigate a crisis of intergalactic proportions and somehow discover who he is truly meant to be.",
+    "director": "Domee Shi, Madeline Sharafian, Adrian Molina"
+  },
+  {
+    "id": 1288445,
+    "slug": "tmdb-1288445",
+    "title": "Mutiny",
+    "release": "2026-08-20",
+    "minutes": 96,
+    "rating": 7.525,
+    "votes": 1207,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy.",
+    "director": "Jean-François Richet"
+  },
+  {
+    "id": 1368314,
+    "slug": "tmdb-1368314",
+    "title": "Passenger",
+    "release": "2026-05-21",
+    "minutes": 94,
+    "rating": 7.213,
+    "votes": 1053,
+    "genres": [
+      "Horror"
+    ],
+    "synopsis": "After a young couple witnesses a gruesome highway accident, they soon realize they did not leave the crash scene alone, as a demonic presence called the Passenger that won't stop until it claims them both turns their van life adventure into a nightmare.",
+    "director": "André Øvredal"
+  },
+  {
+    "id": 1621552,
+    "slug": "tmdb-1621552",
+    "title": "Facing El Chapo",
+    "release": "2026-08-21",
+    "minutes": 91,
+    "rating": 8.724,
+    "votes": 1016,
+    "genres": [
+      "Crime",
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "Two Mexican officers must survive the final hours of their shift after crossing a ruthless cartel boss.",
+    "director": "Chava Cartas"
+  },
+  {
+    "id": 1408208,
+    "slug": "tmdb-1408208",
+    "title": "Exit 8",
+    "release": "2026-04-10",
+    "minutes": 95,
+    "rating": 6.982,
+    "votes": 1001,
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "synopsis": "A man trapped in an endless sterile subway passageway sets out to find Exit 8. The rules of his quest are simple: do not overlook anything out of the ordinary. If you discover an anomaly, turn back immediately. If you don’t, carry on. Then leave from Exit 8. But even a single oversight will send him back to the beginning. Will he ever reach his goal and escape this infinite corridor?",
+    "director": "Genki Kawamura"
+  },
+  {
+    "id": 1223601,
+    "slug": "tmdb-1223601",
+    "title": "Sisu: Road to Revenge",
+    "release": "2025-11-20",
+    "minutes": 89,
+    "rating": 7.264,
+    "votes": 990,
+    "genres": [
+      "Action",
+      "War",
+      "Thriller"
+    ],
+    "synopsis": "Returning to the house where his family was brutally murdered during the war, \"the man who refuses to die\" dismantles it, loads it on a truck, and is determined to rebuild it somewhere safe in their honor. When the commander who killed his family comes back hellbent on finishing the job, a relentless, eye-popping cross-country chase ensues.",
+    "director": "Jalmari Helander"
+  },
+  {
+    "id": 1101412,
+    "slug": "tmdb-1101412",
+    "title": "Fall 2: Deadpoint",
+    "release": "2026-09-02",
+    "minutes": 98,
+    "rating": 7.148,
+    "votes": 974,
+    "genres": [
+      "Thriller"
+    ],
+    "synopsis": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival.",
+    "director": "Michael Spierig, Peter Spierig"
+  },
+  {
+    "id": 1377237,
+    "slug": "tmdb-1377237",
+    "title": "Runner",
+    "release": "2026-09-07",
+    "minutes": 98,
+    "rating": 8.084,
+    "votes": 955,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Thriller"
+    ],
+    "synopsis": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+    "director": "Scott Waugh"
+  },
+  {
+    "id": 1114967,
+    "slug": "tmdb-1114967",
+    "title": "Good Fortune",
+    "release": "2025-10-17",
+    "minutes": 97,
+    "rating": 6.844,
+    "votes": 941,
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "synopsis": "A well-meaning but rather inept angel named Gabriel meddles in the lives of a struggling gig worker and a wealthy capitalist.",
+    "director": "Aziz Ansari"
+  },
+  {
+    "id": 696393,
+    "slug": "tmdb-696393",
+    "title": "Cold Storage",
+    "release": "2026-02-13",
+    "minutes": 99,
+    "rating": 6.661,
+    "votes": 908,
+    "genres": [
+      "Horror",
+      "Science Fiction",
+      "Comedy"
+    ],
+    "synopsis": "When a mutating, highly contagious fungus escapes a sealed facility, two employees – joined by a grizzled bioterror operative – must survive the wildest night shift ever to save humanity from extinction.",
+    "director": "Jonny Campbell"
+  },
+  {
+    "id": 1356039,
+    "slug": "tmdb-1356039",
+    "title": "Counterattack",
+    "release": "2025-02-28",
+    "minutes": 85,
+    "rating": 8.267,
+    "votes": 886,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "synopsis": "When a hostage rescue mission creates a new enemy, Capt. Guerrero and his elite soldiers must face an ambush by a criminal group.",
+    "director": "Chava Cartas"
+  },
+  {
+    "id": 1242332,
+    "slug": "tmdb-1242332",
+    "title": "Normal",
+    "release": "2026-04-17",
+    "minutes": 91,
+    "rating": 7.157,
+    "votes": 859,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "synopsis": "An unassuming substitute sheriff with a troubled past responds to a bank robbery in a small, sleepy town and unknowingly uncovers something far more explosive.",
+    "director": "Ben Wheatley"
+  },
+  {
+    "id": 1422096,
+    "slug": "tmdb-1422096",
+    "title": "Good Boy",
+    "release": "2025-10-02",
+    "minutes": 73,
+    "rating": 6.553,
+    "votes": 830,
+    "genres": [
+      "Horror"
+    ],
+    "synopsis": "A loyal dog moves to a rural family home with his owner Todd, only to discover supernatural forces lurking in the shadows. As dark entities threaten his human companion, the brave pup must fight to protect the one he loves most.",
+    "director": "Ben Leonberg"
+  },
+  {
+    "id": 1400837,
+    "slug": "tmdb-1400837",
+    "title": "Other Mommy",
+    "release": "2026-10-08",
+    "minutes": 93,
+    "rating": 6.578,
+    "votes": 801,
+    "genres": [
+      "Horror"
+    ],
+    "synopsis": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+    "director": "Rob Savage"
+  },
+  {
+    "id": 929204,
+    "slug": "tmdb-929204",
+    "title": "Wallace & Gromit: Vengeance Most Fowl",
+    "release": "2024-12-18",
+    "minutes": 79,
+    "rating": 7.449,
+    "votes": 787,
+    "genres": [
+      "Animation",
+      "Family",
+      "Comedy",
+      "Science Fiction"
+    ],
+    "synopsis": "Gromit’s concern that Wallace is becoming too dependent on his inventions proves justified, when Wallace invents a “smart” gnome that seems to develop a mind of its own. When it emerges that a vengeful figure from the past might be masterminding things, it falls to Gromit to battle sinister forces and save his master… or Wallace may never be able to invent again!",
+    "director": "Nick Park, Merlin Crossingham"
+  },
+  {
+    "id": 1386315,
+    "slug": "tmdb-1386315",
+    "title": "The Runner",
+    "release": "2026-09-02",
+    "minutes": 86,
+    "rating": 6.596,
+    "votes": 757,
+    "genres": [
+      "Thriller",
+      "Action"
+    ],
+    "synopsis": "Maia Marten, a brilliant London lawyer, has her life shattered by a single call on her morning run: her son has been taken. To get him back, she must keep running, obey every ruthless command, and trust no one-each second a test of how far a mother will go to save her child.",
+    "director": "Kevin Macdonald"
+  },
+  {
+    "id": 972533,
+    "slug": "tmdb-972533",
+    "title": "Last Breath",
+    "release": "2025-02-28",
+    "minutes": 93,
+    "rating": 6.85,
+    "votes": 746,
+    "genres": [
+      "Thriller",
+      "Drama"
+    ],
+    "synopsis": "Seasoned deep-sea divers battle the raging elements to rescue their crewmate trapped hundreds of feet below the ocean's surface.",
+    "director": "Alex Parkinson"
+  },
+  {
+    "id": 1125899,
+    "slug": "tmdb-1125899",
+    "title": "Cleaner",
+    "release": "2025-02-21",
+    "minutes": 97,
+    "rating": 6.608,
+    "votes": 715,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "When a group of radical activists take over an energy company's annual gala, seizing 300 hostages, an ex-soldier turned window cleaner suspended 50 storeys up on the outside of the building must save those trapped inside, including her older brother.",
+    "director": "Martin Campbell"
+  },
+  {
+    "id": 1239193,
+    "slug": "tmdb-1239193",
+    "title": "Deep Cover",
+    "release": "2025-06-12",
+    "minutes": 99,
+    "rating": 6.704,
+    "votes": 698,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "synopsis": "Kat is an improv comedy teacher beginning to question if she’s missed her shot at success. When an undercover cop offers her the role of a lifetime, she recruits two of her students to infiltrate London’s gangland by impersonating dangerous criminals.",
+    "director": "Tom Kingsley"
+  },
+  {
+    "id": 1564614,
+    "slug": "tmdb-1564614",
+    "title": "Leviticus",
+    "release": "2026-06-18",
+    "minutes": 88,
+    "rating": 6.842,
+    "votes": 696,
+    "genres": [
+      "Horror",
+      "Romance"
+    ],
+    "synopsis": "Two teenage boys must escape a violent entity that takes the form of the person they desire most:  each other.",
+    "director": "Adrian Chiarella"
+  },
+  {
+    "id": 1383731,
+    "slug": "tmdb-1383731",
+    "title": "Protector",
+    "release": "2026-03-06",
+    "minutes": 90,
+    "rating": 8.358,
+    "votes": 653,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "Nikki's life is shattered when her daughter is kidnapped. Thrust into the criminal underworld while hunted by cops and military, she must fight to rescue her child.",
+    "director": "Adrian Grünberg"
+  },
+  {
+    "id": 15916,
+    "slug": "tmdb-15916",
+    "title": "Angel's Egg",
+    "release": "2025-11-19",
+    "minutes": 73,
+    "rating": 7.686,
+    "votes": 650,
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "synopsis": "In the ruins of a strange city, a young girl takes care of a large egg she holds carefully in her arms. She bonds with a boy who is searching for a bird he saw in a dream.",
+    "director": "Mamoru Oshii"
+  },
+  {
+    "id": 1307118,
+    "slug": "tmdb-1307118",
+    "title": "Soulm8te",
+    "release": "2026-07-31",
+    "minutes": 99,
+    "rating": 7.379,
+    "votes": 623,
+    "genres": [
+      "Horror",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "synopsis": "After a ruthless tech giant acquires a small robotics company, a grieving engineer is tasked with testing their new AI companion. But when he attempts to reprogram her to be a truly sentient soulmate, she develops needs of her own—unleashing a relentless spree of precision-engineered mayhem.",
+    "director": "Kate Dolan"
+  },
+  {
+    "id": 1084187,
+    "slug": "tmdb-1084187",
+    "title": "Pretty Lethal",
+    "release": "2026-03-25",
+    "minutes": 89,
+    "rating": 6.771,
+    "votes": 578,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Horror"
+    ],
+    "synopsis": "A troupe of ballerinas find themselves fighting for survival as they attempt to escape from a remote inn after their bus breaks down on the way to a dance competition.",
+    "director": "Vicky Jewson"
+  },
+  {
+    "id": 1242265,
+    "slug": "tmdb-1242265",
+    "title": "Fuze",
+    "release": "2026-04-03",
+    "minutes": 96,
+    "rating": 7.102,
+    "votes": 569,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "synopsis": "An unexploded WWII bomb is discovered on a busy construction site in the centre of London. Chaos ensues as the military and police begin a mass evacuation against a ticking clock.",
+    "director": "David Mackenzie"
+  },
+  {
+    "id": 1560520,
+    "slug": "tmdb-1560520",
+    "title": "Batman: Knightfall Part 1: Knightfall",
+    "release": "2026-08-25",
+    "minutes": 79,
+    "rating": 8.976,
+    "votes": 553,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "synopsis": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
+    "director": "Jeff Wamester"
+  },
+  {
+    "id": 1235746,
+    "slug": "tmdb-1235746",
+    "title": "Dead of Winter",
+    "release": "2025-09-26",
+    "minutes": 98,
+    "rating": 6.507,
+    "votes": 537,
+    "genres": [
+      "Thriller",
+      "Action"
+    ],
+    "synopsis": "A widowed fisherwoman, travelling alone through snowbound northern Minnesota, interrupts the kidnapping of a teenage girl. Hours from the nearest town and with no phone service, she realizes that she is the young girl's only hope.",
+    "director": "Brian Kirk"
+  },
+  {
+    "id": 1158996,
+    "slug": "tmdb-1158996",
+    "title": "Souleymane's Story",
+    "release": "2025-06-26",
+    "minutes": 94,
+    "rating": 7.507,
+    "votes": 425,
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "As he pedals through the streets of Paris to deliver meals, Souleymane recounts his story. In two days, he has to go through his asylum application interview, the key to obtaining papers, but Souleymane is not ready.",
+    "director": "Boris Lojkine"
+  },
+  {
+    "id": 774370,
+    "slug": "tmdb-774370",
+    "title": "Dog Man",
+    "release": "2025-01-31",
+    "minutes": 89,
+    "rating": 7.326,
+    "votes": 420,
+    "genres": [
+      "Family",
+      "Comedy",
+      "Adventure",
+      "Animation",
+      "Action"
+    ],
+    "synopsis": "When a faithful police dog and his human police officer owner are injured together on the job, a harebrained but life-saving surgery fuses the two of them together and Dog Man is born. Dog Man is sworn to protect and serve—and fetch, sit and roll over. As Dog Man embraces his new identity and strives to impress his Chief, he must stop the pretty evil plots of feline supervillain Petey the Cat.",
+    "director": "Peter Hastings"
+  },
+  {
+    "id": 1480382,
+    "slug": "tmdb-1480382",
+    "title": "The Voice of Hind Rajab",
+    "release": "2025-12-17",
+    "minutes": 89,
+    "rating": 8.091,
+    "votes": 413,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "synopsis": "January 29, 2024. Red Crescent volunteers receive an emergency call. A five-year old girl is trapped in a car under fire in Gaza, pleading for rescue. While trying to keep her on the line, they do everything they can to get an ambulance to her. Her name was Hind Rajab.",
+    "director": "Kaouther Ben Hania"
+  },
+  {
+    "id": 1514026,
+    "slug": "tmdb-1514026",
+    "title": "Buddy",
+    "release": "2026-08-28",
+    "minutes": 96,
+    "rating": 6.684,
+    "votes": 384,
+    "genres": [
+      "Horror",
+      "Comedy",
+      "Fantasy"
+    ],
+    "synopsis": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+    "director": "Casper Kelly"
+  },
+  {
+    "id": 1312946,
+    "slug": "tmdb-1312946",
+    "title": "The Map That Leads to You",
+    "release": "2025-08-20",
+    "minutes": 96,
+    "rating": 6.712,
+    "votes": 382,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "synopsis": "Heather is a young woman traveling Europe with friends before starting her perfectly planned life. A chance meeting with Jack sparks an unexpected romance that leads to deep emotional discovery. As secrets and life choices test their bond, her path changes forever.",
+    "director": "Lasse Hallström"
+  },
+  {
+    "id": 1356670,
+    "slug": "tmdb-1356670",
+    "title": "Late Shift",
+    "release": "2025-08-01",
+    "minutes": 92,
+    "rating": 7.836,
+    "votes": 381,
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "Dedicated nurse Floria navigates the relentless pace of her hospital’s understaffed surgical ward with humanity and warmth. As her overnight shift intensifies, she is pushed to the brink in a race against time.",
+    "director": "Petra Biondina Volpe"
+  },
+  {
+    "id": 991494,
+    "slug": "tmdb-991494",
+    "title": "The SpongeBob Movie: Search for SquarePants",
+    "release": "2025-12-19",
+    "minutes": 88,
+    "rating": 6.741,
+    "votes": 380,
+    "genres": [
+      "Adventure",
+      "Family",
+      "Animation",
+      "Comedy",
+      "Fantasy"
+    ],
+    "synopsis": "Desperate to be a big guy, SpongeBob sets out to prove his bravery to Mr. Krabs by following The Flying Dutchman—a mysterious swashbuckling ghost pirate—on a seafaring adventure that takes him to the deepest depths of the deep sea, where no Sponge has gone before.",
+    "director": "Derek Drymon"
+  },
+  {
+    "id": 1400782,
+    "slug": "tmdb-1400782",
+    "title": "The Perfect Neighbor",
+    "release": "2025-10-10",
+    "minutes": 97,
+    "rating": 6.813,
+    "votes": 371,
+    "genres": [
+      "Crime",
+      "Documentary"
+    ],
+    "synopsis": "Police bodycam footage reveals how a long-running neighborhood dispute turned fatal in this documentary about fear, prejudice and Stand Your Ground laws.",
+    "director": "Geeta Gandbhir"
+  },
+  {
+    "id": 1382832,
+    "slug": "tmdb-1382832",
+    "title": "Hungry",
+    "release": "2026-06-03",
+    "minutes": 93,
+    "rating": 6.663,
+    "votes": 366,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "synopsis": "A group of holidaymakers must fight for their lives against a rampaging hippo on the loose after becoming lost in the Louisiana swamplands.",
+    "director": "James Nunn"
+  },
+  {
+    "id": 926606,
+    "slug": "tmdb-926606",
+    "title": "The Home",
+    "release": "2025-07-25",
+    "minutes": 95,
+    "rating": 6.854,
+    "votes": 350,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "synopsis": "A troubled man starts working at a retirement home and realizes its residents and caretakers harbor sinister secrets. As he investigates the building and its forbidden fourth floor, he starts to uncover connections to his own past and upbringing as a foster child.",
+    "director": "James DeMonaco"
+  },
+  {
+    "id": 1232449,
+    "slug": "tmdb-1232449",
+    "title": "Young Hearts",
+    "release": "2025-03-14",
+    "minutes": 99,
+    "rating": 8.5,
+    "votes": 347,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "synopsis": "14-year-old Elias increasingly feels like an outsider in his village. When he meets his new neighbour of the same age, Alexander, Elias is confronted with his burgeoning sexuality.",
+    "director": "Anthony Schatteman"
+  },
+  {
+    "id": 1280672,
+    "slug": "tmdb-1280672",
+    "title": "One of Them Days",
+    "release": "2025-01-17",
+    "minutes": 97,
+    "rating": 6.676,
+    "votes": 338,
+    "genres": [
+      "Comedy"
+    ],
+    "synopsis": "When one roommate's boyfriend blows their rent money, two best friends embark on a chaotic race against time to avoid eviction while trying to keep their friendship intact.",
+    "director": "Lawrence Lamont"
+  },
+  {
+    "id": 1294189,
+    "slug": "tmdb-1294189",
+    "title": "The Mongoose",
+    "release": "2026-10-30",
+    "minutes": 99,
+    "rating": 6.59,
+    "votes": 333,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
+    "director": "Mark Vanselow"
+  },
+  {
+    "id": 1160956,
+    "slug": "tmdb-1160956",
+    "title": "Panda Plan",
+    "release": "2025-01-17",
+    "minutes": 99,
+    "rating": 6.855,
+    "votes": 325,
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "synopsis": "International action star Jackie Chan is invited to the adoption ceremony of a rare baby panda, but after an international crime syndicate attempts to kidnap the bear, Jackie has to save the bear using his stunt work skills.",
+    "director": "Zhang Luan"
+  },
+  {
+    "id": 1291335,
+    "slug": "tmdb-1291335",
+    "title": "Solo Mio",
+    "release": "2026-02-06",
+    "minutes": 96,
+    "rating": 7.4,
+    "votes": 324,
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "synopsis": "After Matt's dreams of a picturesque Italian wedding are shattered when his fiancée leaves him at the altar, he embarks on his planned honeymoon across Italy alone, immersing himself in the country's vibrant culture, food, and beauty, meeting Gia along the way.",
+    "director": "Charles Kinnane, Daniel Kinnane"
+  },
+  {
+    "id": 1612018,
+    "slug": "tmdb-1612018",
+    "title": "Jackass: Best and Last",
+    "release": "2026-06-26",
+    "minutes": 95,
+    "rating": 7.263,
+    "votes": 320,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Documentary"
+    ],
+    "synopsis": "The fifth and final installment to Jackass franchise where the crew go on one last insane crusade.",
+    "director": "Jeff Tremaine"
+  },
+  {
+    "id": 605722,
+    "slug": "tmdb-605722",
+    "title": "Long Distance",
+    "release": "2025-07-03",
+    "minutes": 87,
+    "rating": 6.64,
+    "votes": 317,
+    "genres": [
+      "Science Fiction",
+      "Comedy",
+      "Action"
+    ],
+    "synopsis": "After crash-landing on an alien planet, an asteroid miner must contend with the challenges of his new surroundings, while making his way across the harsh terrain to the only other survivor – a woman who is trapped in her escape pod.",
+    "director": "Will Speck, Josh Gordon"
+  },
+  {
+    "id": 1429744,
+    "slug": "tmdb-1429744",
+    "title": "Ziam",
+    "release": "2025-07-09",
+    "minutes": 96,
+    "rating": 6.78,
+    "votes": 316,
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Action"
+    ],
+    "synopsis": "In a fight for survival against a horrifying army of zombies, a former Muay Thai fighter must use skill, speed and grit to save his girlfriend.",
+    "director": "Kulp Kaljareuk"
+  },
+  {
+    "id": 1203329,
+    "slug": "tmdb-1203329",
+    "title": "The Witcher: Sirens of the Deep",
+    "release": "2025-02-11",
+    "minutes": 92,
+    "rating": 6.8,
+    "votes": 312,
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Action"
+    ],
+    "synopsis": "When human sailors are attacked by mysterious creatures of the deep, only one person can stop the war between land and sea: the Witcher, Geralt of Rivia.",
+    "director": "Kang Hei Chul"
+  },
+  {
+    "id": 804370,
+    "slug": "tmdb-804370",
+    "title": "Arco",
+    "release": "2025-11-14",
+    "minutes": 89,
+    "rating": 7.532,
+    "votes": 312,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family",
+      "Science Fiction"
+    ],
+    "synopsis": "Ten-year-old Arco lives in a far future. During his first flight in his rainbow suit, he loses control and falls into the past. Iris, a girl his age from 2075, comes to his rescue and tries by any means to help send him back to his own era.",
+    "director": "Ugo Bienvenu"
+  },
+  {
+    "id": 1107166,
+    "slug": "tmdb-1107166",
+    "title": "Psycho Killer",
+    "release": "2026-02-20",
+    "minutes": 91,
+    "rating": 6.638,
+    "votes": 287,
+    "genres": [
+      "Crime",
+      "Horror",
+      "Mystery"
+    ],
+    "synopsis": "Following the brutal murder of her husband, a Kansas highway patrol officer sets out on a journey to track down the perpetrator. As the hunt progresses, she comes to realize the man responsible is a sadistic serial killer, and the depth of his mental depravity and his sinister agenda is more twisted than anyone could have imagined.",
+    "director": "Gavin Polone"
+  },
+  {
+    "id": 1117857,
+    "slug": "tmdb-1117857",
+    "title": "In Your Dreams",
+    "release": "2025-11-07",
+    "minutes": 87,
+    "rating": 6.916,
+    "votes": 285,
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "synopsis": "Stevie and her little brother Elliot journey into the wildly absurd landscape of their own dreams to ask the Sandman to grant them the perfect family.",
+    "director": "Alexander Woo"
+  },
+  {
+    "id": 926670,
+    "slug": "tmdb-926670",
+    "title": "Henry Danger: The Movie",
+    "release": "2025-01-17",
+    "minutes": 86,
+    "rating": 7.553,
+    "votes": 282,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Family",
+      "Science Fiction"
+    ],
+    "synopsis": "Henry Hart meets a superfan—eager to fight crime with Kid Danger—who comes into possession of a device that can open up alternate realities. Facing a wild ride, Henry will need his best friend Jasper and his new superfan sidekick to find his way out or be stuck in another dimension forever.",
+    "director": "Joe Menendez"
+  },
+  {
+    "id": 1668364,
+    "slug": "tmdb-1668364",
+    "title": "Desire",
+    "release": "2026-07-17",
+    "minutes": 97,
+    "rating": 6.579,
+    "votes": 279,
+    "genres": [
+      "Mystery",
+      "Drama"
+    ],
+    "synopsis": "Lucero’s life appears immaculate: a wealthy household, a devoted husband, and two children who embody the promise of a perfect family. Yet beneath this surface simmers a quiet dissatisfaction. When Matías, a young swimming coach hired by her husband, enters their lives, Lucero finds herself pulled into a risky and consuming relationship. As secrecy, desire, and jealousy tighten their grip, the boundaries within the family begin to collapse, placing mother and daughter in a dangerous emotional triangle that threatens to shatter everything Lucero has built.",
+    "director": "Teresa Simone"
+  },
+  {
+    "id": 1127110,
+    "slug": "tmdb-1127110",
+    "title": "Diablo",
+    "release": "2025-06-13",
+    "minutes": 91,
+    "rating": 7.296,
+    "votes": 279,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "synopsis": "Ex-con Kris Chaney seizes the daughter of a Colombian gangster to fulfill a noble promise to the young girl's mother. When her father enlists both the criminal underworld and a psychotic killer to exact his revenge, Kris relies on everything he's ever learned to stay alive and keep his word.",
+    "director": "Ernesto Díaz Espinoza"
+  },
+  {
+    "id": 1078600,
+    "slug": "tmdb-1078600",
+    "title": "Marked Men: Rule + Shaw",
+    "release": "2025-01-22",
+    "minutes": 93,
+    "rating": 6.718,
+    "votes": 271,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "synopsis": "Shaw Landon has loved Rule Archer from the moment she laid eyes on him. Rule, a fiery-tempered rebel tattoo artist, doesn’t have time for a good girl pre-med student like Shaw — even if she’s the only one who can see the person he truly is. She lives by other people’s rules; he makes his own. But a short skirt, too many birthday cocktails, and spilled secrets lead to a night neither can forget. Now, Shaw and Rule must figure out how a girl like her and a guy like him are supposed to be together without destroying their love…or each other.",
+    "director": "Nick Cassavetes"
+  },
+  {
+    "id": 1059073,
+    "slug": "tmdb-1059073",
+    "title": "Winter Spring Summer or Fall",
+    "release": "2025-04-25",
+    "minutes": 97,
+    "rating": 7.302,
+    "votes": 268,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "synopsis": "Remi and Barnes, two very different teenagers, meet by chance in the winter of their senior year, then spend four  days together over the course of a year that will change their lives forever.",
+    "director": "Tiffany Paulsen"
+  },
+  {
+    "id": 1517772,
+    "slug": "tmdb-1517772",
+    "title": "Unknown Number: The High School Catfish",
+    "release": "2025-08-29",
+    "minutes": 94,
+    "rating": 6.733,
+    "votes": 264,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "Vulgar, taunting texts blow up the phones of a teen and her boyfriend. Who's sending them — and why? This twisty documentary reveals the shocking answer.",
+    "director": "Skye Borgman"
+  },
+  {
+    "id": 1297763,
+    "slug": "tmdb-1297763",
+    "title": "Batman Ninja vs. Yakuza League",
+    "release": "2025-03-18",
+    "minutes": 90,
+    "rating": 6.732,
+    "votes": 265,
+    "genres": [
+      "Animation",
+      "Action",
+      "Science Fiction"
+    ],
+    "synopsis": "The Batman family has returned to the present to discover that Japan has disappeared, and a giant island - Hinomoto - is now in the sky over Gotham City.  At the top sit the Yakuza, a group of superpowered individuals who reign without honor or humanity and look suspiciously like the Justice League. Now, it’s up to Batman and his allies to save Gotham!",
+    "director": "Jumpei Mizusaki, Shinji Takagi"
+  },
+  {
+    "id": 1242501,
+    "slug": "tmdb-1242501",
+    "title": "Icefall",
+    "release": "2025-11-04",
+    "minutes": 99,
+    "rating": 6.6,
+    "votes": 264,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "synopsis": "A young Indigenous game warden arrests an infamous poacher only to discover that the poacher knows the location of a plane carrying millions of dollars that has crashed in a frozen lake. When a group of criminals and dirty cops are alerted to the poacher’s whereabouts, the warden and the poacher team up to fight back and escape across the treacherous lake before the ice melts.",
+    "director": "Stefan Ruzowitzky"
+  },
+  {
+    "id": 1175174,
+    "slug": "tmdb-1175174",
+    "title": "Fackham Hall",
+    "release": "2025-12-05",
+    "minutes": 97,
+    "rating": 6.567,
+    "votes": 261,
+    "genres": [
+      "Comedy"
+    ],
+    "synopsis": "A new servant embarks on an unlikely relationship with the youngest daughter of a prominent English family. Simultaneously, rivalries are spilling over in the Davenport family, led by the Lord and Lady as they also weather the epic failure of the wedding of their eldest daughter to her caddish cousin.",
+    "director": "Jim O'Hanlon"
+  },
+  {
+    "id": 1487861,
+    "slug": "tmdb-1487861",
+    "title": "Elize: Shadows of a Woman",
+    "release": "2026-07-22",
+    "minutes": 93,
+    "rating": 7.4,
+    "votes": 252,
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Drama"
+    ],
+    "synopsis": "In this retelling of a real case, a former escort discovers her wealthy husband's infidelity and struggles to cope as betrayal poisons their marriage.",
+    "director": "Vellas"
+  },
+  {
+    "id": 870360,
+    "slug": "tmdb-870360",
+    "title": "The Day the Earth Blew Up: A Looney Tunes Movie",
+    "release": "2025-03-14",
+    "minutes": 91,
+    "rating": 7.526,
+    "votes": 252,
+    "genres": [
+      "Family",
+      "Comedy",
+      "Adventure",
+      "Animation",
+      "Science Fiction"
+    ],
+    "synopsis": "Porky and Daffy, the classic animated odd couple, turn into unlikely heroes when their antics at the local bubble gum factory uncover a secret alien mind control plot. Against all odds, the two are determined to save their town (and the world!)...that is if they don't drive each other crazy in the process.",
+    "director": "Peter Browngardt"
+  },
+  {
+    "id": 25771,
+    "slug": "tmdb-25771",
+    "title": "Pink Floyd: Live at Pompeii",
+    "release": "2025-04-24",
+    "minutes": 84,
+    "rating": 8.078,
+    "votes": 250,
+    "genres": [
+      "Music",
+      "Documentary"
+    ],
+    "synopsis": "British progressive rock band Pink Floyd perform at the ancient Roman Amphitheatre in the ruins of Pompeii, Italy in 1971. Although the band perform a typical live set from the era, there is no audience beyond the basic film crew.",
+    "director": "Adrian Maben"
+  },
+  {
+    "id": 801937,
+    "slug": "tmdb-801937",
+    "title": "Silent Night, Deadly Night",
+    "release": "2025-12-11",
+    "minutes": 96,
+    "rating": 6.57,
+    "votes": 237,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "synopsis": "After witnessing his parents' brutal murder on Christmas Eve, Billy transforms into a Killer Santa, delivering a yearly spree of calculated, chilling violence. This year, his blood-soaked mission collides with love, as a young woman challenges him to confront his darkness.",
+    "director": "Mike P. Nelson"
+  },
+  {
+    "id": 1253971,
+    "slug": "tmdb-1253971",
+    "title": "Cunk on Life",
+    "release": "2024-12-30",
+    "minutes": 70,
+    "rating": 7.37,
+    "votes": 235,
+    "genres": [
+      "Comedy",
+      "TV Movie"
+    ],
+    "synopsis": "Pioneering documentary maker Philomena Cunk returns with her most ambitious quest to date: venturing right up the universe and everything to examine life and existence in an attempt to find out the point of it all. Along the way, she interrogates experts on subjects from the big bang to biology and art to artificial intelligence. Really get to the nub of it.",
+    "director": "Al Campbell"
+  },
+  {
+    "id": 682012,
+    "slug": "tmdb-682012",
+    "title": "Little Amélie or the Character of Rain",
+    "release": "2025-10-31",
+    "minutes": 77,
+    "rating": 7.9,
+    "votes": 235,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Family"
+    ],
+    "synopsis": "The world is a perplexing, peaceful mystery to Amélie until a miraculous encounter with chocolate ignites her wild sense of curiosity. As she develops a deep attachment to her family's housekeeper, Nishio-san, Amélie discovers the wonders of nature as well as the emotional truths hidden beneath the surface of her family's idyllic life as foreigners in post-war Japan.",
+    "director": "Maïlys Vallade, Liane-cho Han"
+  },
+  {
+    "id": 1185806,
+    "slug": "tmdb-1185806",
+    "title": "PAW Patrol: The Dino Movie",
+    "release": "2026-08-05",
+    "minutes": 88,
+    "rating": 8.146,
+    "votes": 213,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family",
+      "Fantasy",
+      "Comedy"
+    ],
+    "synopsis": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island.",
+    "director": "Cal Brunker"
+  },
+  {
+    "id": 1318621,
+    "slug": "tmdb-1318621",
+    "title": "Descendants: Wicked Wonderland",
+    "release": "2026-07-17",
+    "minutes": 98,
+    "rating": 7.455,
+    "votes": 211,
+    "genres": [
+      "Fantasy",
+      "TV Movie",
+      "Family",
+      "Adventure"
+    ],
+    "synopsis": "Now that the Queen of Hearts is nice and Cinderella is safe, things seem perfect for Red and Chloe… But little do they know that changing the past created a new villain — Maddox Hatter. When Maddox captures the Queen of Hearts, Red and Chloe must work alongside Red’s new sister Pink, Luisa Madrigal’s son Luis, and Maddox’s son Max to save her and Wonderland.",
+    "director": "Kimmy Gatewood"
+  },
+  {
+    "id": 1662317,
+    "slug": "tmdb-1662317",
+    "title": "The Crash",
+    "release": "2026-05-15",
+    "minutes": 95,
+    "rating": 6.797,
+    "votes": 207,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "synopsis": "A teen slams her car into a building, killing her boyfriend and his friend. What seems like a tragic accident becomes a murder case.",
+    "director": "Gareth Johnson"
+  },
+  {
+    "id": 1104845,
+    "slug": "tmdb-1104845",
+    "title": "Plankton: The Movie",
+    "release": "2025-03-07",
+    "minutes": 83,
+    "rating": 6.588,
+    "votes": 204,
+    "genres": [
+      "Family",
+      "Comedy",
+      "Adventure",
+      "Animation",
+      "Science Fiction"
+    ],
+    "synopsis": "Plankton's tangled love story with his sentient computer wife goes sideways when she takes a stand — and decides to destroy the world without him.",
+    "director": "Dave Needham"
+  },
+  {
+    "id": 1755291,
+    "slug": "tmdb-1755291",
+    "title": "NAZA",
+    "release": "2026-09-30",
+    "minutes": 77,
+    "rating": 8.035,
+    "votes": 202,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+    "director": "Yuval Abraham, Rachel Szor"
+  },
+  {
+    "id": 1410082,
+    "slug": "tmdb-1410082",
+    "title": "Sniper: The Last Stand",
+    "release": "2025-01-21",
+    "minutes": 99,
+    "rating": 6.723,
+    "votes": 200,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "To stop an arms dealer from unleashing a deadly superweapon, Ace sniper Brandon Beckett and Agent Zero are deployed to Costa Verde to lead a group of elite soldiers against an unrelenting militia. Taking an untested sniper under his wing, Beckett faces his newest challenge: giving orders instead of receiving them. With both time and ammo running low in a race to save humanity, the team must overcome all odds just to survive.",
+    "director": "Danishka Esterhazy"
+  },
+  {
+    "id": 1300607,
+    "slug": "tmdb-1300607",
+    "title": "Lucca's World",
+    "release": "2025-01-31",
+    "minutes": 96,
+    "rating": 7.3,
+    "votes": 195,
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "Determined to help her son, who has cerebral palsy, Bárbara takes her family to India for an experimental treatment.",
+    "director": "Mariana Chenillo"
+  },
+  {
+    "id": 1165642,
+    "slug": "tmdb-1165642",
+    "title": "Lost in Starlight",
+    "release": "2025-05-30",
+    "minutes": 96,
+    "rating": 7.403,
+    "votes": 190,
+    "genres": [
+      "Animation",
+      "Romance",
+      "Science Fiction",
+      "Drama"
+    ],
+    "synopsis": "When an astronaut leaves Earth for Mars, the vast infinite space divides star-crossed lovers in this animated romance that crosses the cosmos.",
+    "director": "Han Ji-won"
+  },
+  {
+    "id": 1001274,
+    "slug": "tmdb-1001274",
+    "title": "Night Call",
+    "release": "2025-01-17",
+    "minutes": 97,
+    "rating": 6.9,
+    "votes": 185,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "synopsis": "Mady, a student, works as a locksmith by night. He helps Claire get into her apartment and soon realizes that she lied to him about her identity and robbed something that belonged to a dangerous man, Yannick. Mady gets embroiled in a manhunt and will have one night to prove his innocence.",
+    "director": "Michiel Blanchart"
+  },
+  {
+    "id": 1633264,
+    "slug": "tmdb-1633264",
+    "title": "Louis Theroux: Inside the Manosphere",
+    "release": "2026-03-11",
+    "minutes": 92,
+    "rating": 6.572,
+    "votes": 180,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "With rare access and no holds barred, the acclaimed documentarian investigates a growing ultra-masculine network and its controversial influencers.",
+    "director": "Adrian Choa"
+  },
+  {
+    "id": 1607127,
+    "slug": "tmdb-1607127",
+    "title": "One Last Shot",
+    "release": "2026-09-22",
+    "minutes": 98,
+    "rating": 7.2,
+    "votes": 179,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
+    "director": "James Nunn"
+  },
+  {
+    "id": 1252428,
+    "slug": "tmdb-1252428",
+    "title": "Anaconda",
+    "release": "2025-01-23",
+    "minutes": 84,
+    "rating": 7.059,
+    "votes": 179,
+    "genres": [
+      "Adventure",
+      "Horror"
+    ],
+    "synopsis": "A struggling circus crew gets deceived by its former partner, as it embarks on a tour in Thailand. During the journey through a Southeast Asian rainforest, they encounter attacks by a giant python. They meet a mysterious man named Jeff who offers to help, but they soon realize he's a poacher. As they search for Jeff's boat, they face life-and-death struggles with the python and Jeff himself.",
+    "director": "Xiang Qiuliang, Xiang Hesheng"
+  },
+  {
+    "id": 1504358,
+    "slug": "tmdb-1504358",
+    "title": "Don't Say Good Luck",
+    "release": "2026-08-14",
+    "minutes": 96,
+    "rating": 7.2,
+    "votes": 176,
+    "genres": [
+      "Comedy",
+      "Music",
+      "Drama"
+    ],
+    "synopsis": "Sophie Birenbaum is ready for the spotlight as the lead in her high school musical—until she's suddenly facing more drama at home than on the stage.",
+    "director": "Julia Hart"
+  },
+  {
+    "id": 1327688,
+    "slug": "tmdb-1327688",
+    "title": "One Mile: Chapter One",
+    "release": "2026-02-20",
+    "minutes": 90,
+    "rating": 6.634,
+    "votes": 176,
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "synopsis": "After being released from special forces, a father tries to reconnect with his daughter by taking her on a tour of college, but they soon find themselves fighting for more than their lost relationship when a murderous cult pursues them.",
+    "director": "Adam Davidson"
+  },
+  {
+    "id": 987400,
+    "slug": "tmdb-987400",
+    "title": "Aztec Batman: Clash of Empires",
+    "release": "2025-09-19",
+    "minutes": 90,
+    "rating": 7.554,
+    "votes": 175,
+    "genres": [
+      "Animation",
+      "Action",
+      "Fantasy"
+    ],
+    "synopsis": "In the time of the Aztec empire, tragedy strikes Yohualli Coatl when his father is murdered by Spanish conquistadors. To warn King Moctezuma and his high priest, Yoka, of imminent danger, Yohualli escapes to Tenochtitlán. There, he trains in the temple of the bat god Tzinacan with his mentor, developing equipment and weaponry to confront the Spanish invasion and avenge his father’s death. Along the way, he encounters key figures like the fierce Jaguar Woman and the conquistador Hernán Cortés.",
+    "director": "Juan Meza-Leon"
+  },
+  {
+    "id": 1243341,
+    "slug": "tmdb-1243341",
+    "title": "Z-O-M-B-I-E-S 4: Dawn of the Vampires",
+    "release": "2025-07-11",
+    "minutes": 86,
+    "rating": 7.1,
+    "votes": 172,
+    "genres": [
+      "Romance",
+      "Music",
+      "Adventure",
+      "Fantasy",
+      "TV Movie"
+    ],
+    "synopsis": "A new adventure dawns for Zed and Addison when their summer road trip takes an unexpected detour, landing them in the middle of yet another monster rivalry: Daywalkers vs. Vampires. Tensions flare when Zed and Addison find themselves acting as camp counselors between the two opposing supernatural factions. With the help of Eliza and Willa, they must convince sworn enemies Nova and Victor to try to unite their warring worlds before an even greater threat endangers them all.",
+    "director": "Paul Hoen"
+  },
+  {
+    "id": 1439112,
+    "slug": "tmdb-1439112",
+    "title": "Muzzle: City of Wolves",
+    "release": "2025-11-14",
+    "minutes": 93,
+    "rating": 6.553,
+    "votes": 170,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Mystery"
+    ],
+    "synopsis": "LAPD officer Jake Rosser endeavors to lead a peaceful life with his family and retired K-9 officer, Socks. However, tranquility dissolves into chaos when a gang targets them in a brutal attack. Alongside his new K-9 partner Argos, Jake launches into a relentless pursuit of justice, determined to protect his loved ones.",
+    "director": "John Stalberg Jr."
+  },
+  {
+    "id": 1393151,
+    "slug": "tmdb-1393151",
+    "title": "Mr. Nobody Against Putin",
+    "release": "2026-01-21",
+    "minutes": 90,
+    "rating": 7.349,
+    "votes": 169,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "As Russia launches its full-scale invasion of Ukraine, primary schools across Russia’s hinterlands are transformed into recruitment stages for the war. Facing the ethical dilemma of working in a system defined by propaganda and violence, a brave teacher goes undercover to film what’s really happening in his own school.",
+    "director": "David Borenstein"
+  },
+  {
+    "id": 1519168,
+    "slug": "tmdb-1519168",
+    "title": "The Jester 2",
+    "release": "2025-09-15",
+    "minutes": 87,
+    "rating": 6.79,
+    "votes": 167,
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Crime"
+    ],
+    "synopsis": "When teen magician Max crosses paths with the sinister Jester on Halloween night, she must outsmart a supernatural killer whose magic is all too real and whose tricks always end up in blood.",
+    "director": "Colin Krawchuk"
+  },
+  {
+    "id": 1327690,
+    "slug": "tmdb-1327690",
+    "title": "One Mile: Chapter Two",
+    "release": "2026-02-20",
+    "minutes": 84,
+    "rating": 6.585,
+    "votes": 165,
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "synopsis": "Former special forces operative Danny is forced back onto a remote island when a violent, secretive community takes revenge by abducting his daughter Alex, launching a relentless hunt against enemies prepared for his every move.",
+    "director": "Adam Davidson"
+  },
+  {
+    "id": 938150,
+    "slug": "tmdb-938150",
+    "title": "Wardriver",
+    "release": "2026-03-20",
+    "minutes": 93,
+    "rating": 7.297,
+    "votes": 165,
+    "genres": [
+      "Thriller",
+      "Crime"
+    ],
+    "synopsis": "He’s a Wardriver: a hacker who steals from banks, not people—until he’s noticed. Now the money turns violent, and the woman caught in it could save him or kill them both.",
+    "director": "Rebecca Thomas"
+  },
+  {
+    "id": 1307373,
+    "slug": "tmdb-1307373",
+    "title": "Wasteman",
+    "release": "2026-02-20",
+    "minutes": 90,
+    "rating": 7.396,
+    "votes": 163,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "synopsis": "Taylor's hopes for a fresh start post-parole are jeopardised by cellmate Dee's arrival. As Dee takes Taylor under his wing, a vicious attack tests their bond, forcing Taylor to choose between protecting Dee and his own chances at freedom.",
+    "director": "Cal McMau"
+  },
+  {
+    "id": 1241624,
+    "slug": "tmdb-1241624",
+    "title": "Ghost Train",
+    "release": "2026-02-17",
+    "minutes": 95,
+    "rating": 7.208,
+    "votes": 161,
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "synopsis": "Da-kyung, a horror YouTuber desperate for views, uploads a video about the eerie urban legends surrounding Gwanglim Station—the site of the highest number of missing person cases in the country. The video goes viral overnight. Despite everyone's warnings, Da-kyung's thirst for views only grows stronger. But as she digs deeper, she uncovers a shocking secret behind the station…",
+    "director": "Tak Se-woong"
+  },
+  {
+    "id": 1284016,
+    "slug": "tmdb-1284016",
+    "title": "Power Ballad",
+    "release": "2026-05-28",
+    "minutes": 99,
+    "rating": 7.091,
+    "votes": 159,
+    "genres": [
+      "Comedy",
+      "Music",
+      "Drama"
+    ],
+    "synopsis": "When Rick, a past-his-prime wedding singer, meets fading boy-band star Danny during a gig, the two bond over music and a late-night jam session. But when Danny turns one of Rick’s songs into the hit that reignites his career, Rick sets out to reclaim the recognition he believes he deserves - even if it means risking everything he cares about.",
+    "director": "John Carney"
+  },
+  {
+    "id": 1780005,
+    "slug": "tmdb-1780005",
+    "title": "Surviving Hurricane Otis",
+    "release": "2026-10-23",
+    "minutes": 97,
+    "rating": 7.3,
+    "votes": 155,
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "Two estranged brothers struggle to survive Hurricane Otis in Acapulco, where their bond and courage turn adversity into hope.",
+    "director": "Jorge Michel Grau"
+  },
+  {
+    "id": 1699155,
+    "slug": "tmdb-1699155",
+    "title": "Maternal Instinct",
+    "release": "2026-06-12",
+    "minutes": 97,
+    "rating": 7.194,
+    "votes": 155,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "synopsis": "Police pull over a woman who claims she just gave birth. But the baby — and the blood — aren't hers. Twisted lies unravel in this true-crime documentary.",
+    "director": "Jessica Dimmock"
+  },
+  {
+    "id": 1319969,
+    "slug": "tmdb-1319969",
+    "title": "Sketch",
+    "release": "2025-08-06",
+    "minutes": 93,
+    "rating": 6.978,
+    "votes": 153,
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Comedy",
+      "Family"
+    ],
+    "synopsis": "When a young girl’s sketchbook falls into a strange pond, her drawings come to life—chaotic, real, and on the loose. As the town descends into chaos, her family must reunite and stop the monsters they never meant to unleash.",
+    "director": "Seth Worley"
+  },
+  {
+    "id": 1023915,
+    "slug": "tmdb-1023915",
+    "title": "2073",
+    "release": "2024-12-27",
+    "minutes": 83,
+    "rating": 6.695,
+    "votes": 151,
+    "genres": [
+      "Thriller",
+      "Science Fiction",
+      "Drama"
+    ],
+    "synopsis": "Inspired by Chris Marker's iconic 1962 featurette La Jetée; the year is 2073—a not-so-distant dystopian future—and the setting is New San Francisco, the scorched-earth tech-dominant police state where democracy and personal freedom have been well and truly obliterated.",
+    "director": "Asif Kapadia"
+  },
+  {
+    "id": 1009640,
+    "slug": "tmdb-1009640",
+    "title": "Valiant One",
+    "release": "2025-01-31",
+    "minutes": 86,
+    "rating": 6.645,
+    "votes": 148,
+    "genres": [
+      "War",
+      "Thriller",
+      "Action"
+    ],
+    "synopsis": "With tensions between North and South Korea, a US helicopter crashes on the North side. The survivors must work together to protect a civilian tech specialist and find their way out without the help of US military support.",
+    "director": "Steve Barnett"
+  },
+  {
+    "id": 1496696,
+    "slug": "tmdb-1496696",
+    "title": "Breeder",
+    "release": "2026-10-28",
+    "minutes": 97,
+    "rating": 7.102,
+    "votes": 147,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "synopsis": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+    "director": "Alex Goyette"
+  },
+  {
+    "id": 1305717,
+    "slug": "tmdb-1305717",
+    "title": "Hunting Grounds",
+    "release": "2025-05-16",
+    "minutes": 89,
+    "rating": 6.902,
+    "votes": 143,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "Desperate to find refuge for her children, Chloe Marvino runs away from her Mafia tied husband, and finds shelter in a cabin with a recluse drifter named Jake. But as her husband's henchmen draw closer to her, it turns out that Jake is the biggest enemy of them all.",
+    "director": "Derek Barnes"
+  },
+  {
+    "id": 1426680,
+    "slug": "tmdb-1426680",
+    "title": "Our Times",
+    "release": "2025-06-11",
+    "minutes": 90,
+    "rating": 6.535,
+    "votes": 142,
+    "genres": [
+      "Science Fiction",
+      "Romance",
+      "Comedy"
+    ],
+    "synopsis": "Husband and wife Nora and Héctor's scientific breakthrough lets them time travel from 1966 to 2025. As Héctor struggles, Nora thrives—but at what cost?",
+    "director": "Chava Cartas"
+  },
+  {
+    "id": 1212271,
+    "slug": "tmdb-1212271",
+    "title": "Eleanor the Great",
+    "release": "2025-09-26",
+    "minutes": 98,
+    "rating": 6.785,
+    "votes": 137,
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "94-year-old Eleanor Morgenstein tries to rebuild her life after the death of her best friend. As a result, she moves back to New York City after living in Florida for decades.",
+    "director": "Scarlett Johansson"
+  },
+  {
+    "id": 1275945,
+    "slug": "tmdb-1275945",
+    "title": "Avicii - I'm Tim",
+    "release": "2024-12-31",
+    "minutes": 97,
+    "rating": 8.11,
+    "votes": 136,
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "synopsis": "Before Avicii, there was Tim. Through his own words, witness how a prodigious musical talent became one of the defining artists of his generation.",
+    "director": "Henrik Burman"
+  },
+  {
+    "id": 1287536,
+    "slug": "tmdb-1287536",
+    "title": "Dora and the Search for Sol Dorado",
+    "release": "2025-07-02",
+    "minutes": 96,
+    "rating": 6.552,
+    "votes": 134,
+    "genres": [
+      "Family",
+      "Comedy",
+      "Adventure"
+    ],
+    "synopsis": "Dora, Diego, and their new friends trek through the perilous dangers of the Amazonian jungle in search of the ancient and powerful treasure of Sol Dorado to keep it out of enemy hands.",
+    "director": "Alberto Belli"
+  },
+  {
+    "id": 1269644,
+    "slug": "tmdb-1269644",
+    "title": "Amrum",
+    "release": "2026-04-17",
+    "minutes": 93,
+    "rating": 7.17,
+    "votes": 132,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "synopsis": "On Amrum Island in spring 1945, twelve-year-old Nanning hunts seals, fishes at night, and works the fields to help feed his family. When the war ends, his mother sinks into depression, and he must navigate new conflicts while struggling to find his own path.",
+    "director": "Fatih Akin"
+  },
+  {
+    "id": 1242372,
+    "slug": "tmdb-1242372",
+    "title": "Escape from the 21st Century",
+    "release": "2025-02-24",
+    "minutes": 98,
+    "rating": 6.817,
+    "votes": 131,
+    "genres": [
+      "Science Fiction",
+      "Comedy",
+      "Action"
+    ],
+    "synopsis": "Three friends discover that they have the power to travel back and forth 20 years with a sneeze. However, the future is not as good as they hope, and they need to take on the responsibility of saving the world.",
+    "director": "Li Yang"
+  },
+  {
+    "id": 1530510,
+    "slug": "tmdb-1530510",
+    "title": "Mexico 86",
+    "release": "2026-06-05",
+    "minutes": 95,
+    "rating": 7.7,
+    "votes": 127,
+    "genres": [
+      "Comedy",
+      "History",
+      "Drama"
+    ],
+    "synopsis": "When a last-minute chance to host the 1986 World Cup appears, a cunning Mexican bureaucrat, armed with nothing but guts and audacity, cons his way through FIFA to beat the United States, but in a country of power games, every victory has a price.",
+    "director": "Gabriel Ripstein"
+  },
+  {
+    "id": 666154,
+    "slug": "tmdb-666154",
+    "title": "Kayara",
+    "release": "2025-03-30",
+    "minutes": 81,
+    "rating": 7.596,
+    "votes": 125,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "synopsis": "A courageous and athletic teenager, Kayara dreams that she is destined to be the first female to break into the league of Chasquis - the official messengers of the Incan empire. As she learns what it takes to be a Chasqui along with its challenges, she tackles every mission she gets and discovers the ancient stories of her land and her people.",
+    "director": "César Zelada"
+  },
+  {
+    "id": 1628123,
+    "slug": "tmdb-1628123",
+    "title": "BTS THE COMEBACK LIVE | ARIRANG",
+    "release": "2026-03-21",
+    "minutes": 66,
+    "rating": 8.6,
+    "votes": 124,
+    "genres": [
+      "Music"
+    ],
+    "synopsis": "BTS is back. The iconic group returns to the stage for a live reunion concert to perform legendary hits and unveil brand-new tracks.",
+    "director": "Hamish Hamilton, Cameron Whitelaw"
+  },
+  {
+    "id": 793387,
+    "slug": "tmdb-793387",
+    "title": "Holy Night: Demon Hunters",
+    "release": "2025-05-08",
+    "minutes": 92,
+    "rating": 6.9,
+    "votes": 124,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Horror",
+      "Thriller"
+    ],
+    "synopsis": "When a devil-worshipping criminal network plunges Seoul into chaos, the police turn to Holy Night—a trio of supernatural demon hunters—to restore order and defeat the rising evil.",
+    "director": "Im Dae-hee"
+  },
+  {
+    "id": 1445363,
+    "slug": "tmdb-1445363",
+    "title": "EPiC: Elvis Presley in Concert",
+    "release": "2026-02-19",
+    "minutes": 98,
+    "rating": 8.169,
+    "votes": 121,
+    "genres": [
+      "Music",
+      "Documentary"
+    ],
+    "synopsis": "Long-lost footage from Elvis Presley's legendary Las Vegas residency in the 1970s woven together with rare 16mm footage from Elvis on Tour, and 8mm from the Graceland archive, plus recordings of Elvis telling \"his side of the story\" rediscovered during Baz Luhrmann's research for his 2022 film, Elvis.",
+    "director": "Baz Luhrmann"
+  },
+  {
+    "id": 1595481,
+    "slug": "tmdb-1595481",
+    "title": "Kidnapped: Elizabeth Smart",
+    "release": "2026-01-21",
+    "minutes": 91,
+    "rating": 7.267,
+    "votes": 120,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "Elizabeth Smart's harrowing abduction at 14 from her family's Utah home unfolds through her own words and never-before-seen material in this documentary.",
+    "director": "Benedict Sanderson"
+  },
+  {
+    "id": 1319895,
+    "slug": "tmdb-1319895",
+    "title": "Hostile Takeover",
+    "release": "2025-08-08",
+    "minutes": 89,
+    "rating": 6.869,
+    "votes": 118,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Thriller",
+      "TV Movie"
+    ],
+    "synopsis": "Follows Pete, a professional hitman, as he faces a group of assassins after the boss of a crime syndicate suspects disloyalty due to his attendance at Workaholics Anonymous meetings.",
+    "director": "Michael Hamilton-Wright"
+  },
+  {
+    "id": 1437696,
+    "slug": "tmdb-1437696",
+    "title": "Fatherland",
+    "release": "2026-10-23",
+    "minutes": 82,
+    "rating": 7,
+    "votes": 115,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "synopsis": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+    "director": "Paweł Pawlikowski"
+  },
+  {
+    "id": 1312150,
+    "slug": "tmdb-1312150",
+    "title": "Ricky Gervais: Mortality",
+    "release": "2025-12-30",
+    "minutes": 60,
+    "rating": 6.913,
+    "votes": 115,
+    "genres": [
+      "Comedy",
+      "TV Movie"
+    ],
+    "synopsis": "Ricky Gervais tackles life, death and the state of the world in a brutally honest special that spares no topic, even his own mortality.",
+    "director": "John L. Spencer"
+  },
+  {
+    "id": 1371189,
+    "slug": "tmdb-1371189",
+    "title": "Ruth & Boaz",
+    "release": "2025-09-26",
+    "minutes": 93,
+    "rating": 7.316,
+    "votes": 114,
+    "genres": [
+      "Romance",
+      "Drama",
+      "Music"
+    ],
+    "synopsis": "A talented singer leaves the Atlanta music scene and starts over in small-town Tennessee, where she finds love and new purpose but can't escape the past.",
+    "director": "Alanna Brown"
+  },
+  {
+    "id": 1366906,
+    "slug": "tmdb-1366906",
+    "title": "The Gates",
+    "release": "2026-03-13",
+    "minutes": 99,
+    "rating": 7.342,
+    "votes": 114,
+    "genres": [
+      "Thriller"
+    ],
+    "synopsis": "Three friends on a road trip witness a murder inside a gated community, only to become trapped and hunted by its residents as suspicion, fear and a sinister patriarch threaten to tear them apart.",
+    "director": "John Burr"
+  },
+  {
+    "id": 1255718,
+    "slug": "tmdb-1255718",
+    "title": "Plainclothes",
+    "release": "2025-09-19",
+    "minutes": 97,
+    "rating": 7.263,
+    "votes": 114,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Crime"
+    ],
+    "synopsis": "In 1990s New York, an undercover police officer receives an assignment to lure and arrest gay men. However, he's surprised to discover a scintillating connection with one of his targets. As their secret connection deepens and internal pressure to deliver arrests intensifies, he finds himself torn between duty and desire.",
+    "director": "Carmen Emmi"
+  },
+  {
+    "id": 1205229,
+    "slug": "tmdb-1205229",
+    "title": "Night of the Zoopocalypse",
+    "release": "2025-03-07",
+    "minutes": 91,
+    "rating": 6.73,
+    "votes": 113,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Horror",
+      "Adventure",
+      "Science Fiction",
+      "Family"
+    ],
+    "synopsis": "A wolf and mountain lion team up when a meteor unleashes a virus turning zoo animals into zombies. They join forces with other survivors to rescue the zoo and stop the deranged mutant leader from spreading the virus.",
+    "director": "Ricardo Curtis, Rodrigo Perez-Castro"
+  },
+  {
+    "id": 1330443,
+    "slug": "tmdb-1330443",
+    "title": "Strange Harvest",
+    "release": "2025-08-08",
+    "minutes": 94,
+    "rating": 6.536,
+    "votes": 112,
+    "genres": [
+      "Horror",
+      "Crime",
+      "Mystery"
+    ],
+    "synopsis": "Detectives are thrust into a chilling hunt for a sadistic serial killer from the past whose return marks the beginning of a new wave of grotesque, otherworldly crimes tied to a cosmic force.",
+    "director": "Stuart Ortiz"
+  },
+  {
+    "id": 1641319,
+    "slug": "tmdb-1641319",
+    "title": "Sniper: No Nation",
+    "release": "2026-04-07",
+    "minutes": 96,
+    "rating": 6.757,
+    "votes": 111,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "Brandon Beckett and Agent Zero lead a rescue mission in Costa Verde when their friends are taken hostage.",
+    "director": "Trevor Calverley"
+  },
+  {
+    "id": 1477453,
+    "slug": "tmdb-1477453",
+    "title": "Trainwreck: The Astroworld Tragedy",
+    "release": "2025-06-10",
+    "minutes": 80,
+    "rating": 6.613,
+    "votes": 111,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "Featuring exclusive interviews with survivors, paramedics and festival staff, this documentary examines the 2021 Astroworld tragedy and its aftermath.",
+    "director": "Yemi Bamiro"
+  },
+  {
+    "id": 1437446,
+    "slug": "tmdb-1437446",
+    "title": "The Twister: Caught in the Storm",
+    "release": "2025-03-19",
+    "minutes": 89,
+    "rating": 6.732,
+    "votes": 110,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "In May 2011, a massive tornado ripped through Joplin, Missouri. With pulse-pounding firsthand footage, this documentary goes inside a deadly twister.",
+    "director": "Alexandra Lacey"
+  },
+  {
+    "id": 1121914,
+    "slug": "tmdb-1121914",
+    "title": "Broken Rage",
+    "release": "2025-02-13",
+    "minutes": 66,
+    "rating": 6.607,
+    "votes": 107,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Comedy"
+    ],
+    "synopsis": "A seemingly unremarkable man called “Mouse” is caught by the police. In exchange for his freedom, he goes undercover, infiltrates a drug ring, and arranges a fake deal, but an unexpected turn of events occurs.",
+    "director": "Takeshi Kitano"
+  },
+  {
+    "id": 1280282,
+    "slug": "tmdb-1280282",
+    "title": "Gabby's Dollhouse: The Movie",
+    "release": "2025-09-13",
+    "minutes": 98,
+    "rating": 6.689,
+    "votes": 106,
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "synopsis": "When her beloved dollhouse is accidentally claimed by an eccentric cat lady during a road trip to Cat Francisco, Gabby embarks on a real-world adventure to reunite the Gabby Cats and rescue her most prized possession before it is too late.",
+    "director": "Ryan Crego"
+  },
+  {
+    "id": 47060,
+    "slug": "tmdb-47060",
+    "title": "The Hole",
+    "release": "2026-07-10",
+    "minutes": 95,
+    "rating": 7.1,
+    "votes": 106,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Science Fiction"
+    ],
+    "synopsis": "Towards the end of the 20th-century, almost the entire population of Taiwan has expired from a strange plague that ravished the island. As rain pours down relentlessly, a single man is stuck with an unfinished plumbing job and a hole in his floor, resulting in a very odd relationship with the woman living below him.",
+    "director": "Tsai Ming-liang"
+  },
+  {
+    "id": 1397485,
+    "slug": "tmdb-1397485",
+    "title": "Girls Like Girls",
+    "release": "2026-06-19",
+    "minutes": 95,
+    "rating": 7.5,
+    "votes": 105,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "synopsis": "After her mother's passing, 17-year-old Coley navigates new feelings of intimacy with Sonya in rural Oregon, where both girls must overcome their mutual uncertainties and self-doubt to embrace their connection.",
+    "director": "Hayley Kiyoko"
+  },
+  {
+    "id": 1487317,
+    "slug": "tmdb-1487317",
+    "title": "Therapy Done Right",
+    "release": "2026-10-16",
+    "minutes": 97,
+    "rating": 7.414,
+    "votes": 99,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "synopsis": "A psychoanalyst who's lost faith in traditional therapy crosses every boundary to help a blocked novelist in this cutting Argentine dark comedy.",
+    "director": "Hernán Goldfrid"
+  },
+  {
+    "id": 843352,
+    "slug": "tmdb-843352",
+    "title": "Legend of the White Dragon",
+    "release": "2026-08-28",
+    "minutes": 97,
+    "rating": 6.796,
+    "votes": 98,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "synopsis": "Forced to hide in the shadows, fugitive hero Erik Reed must clear his name to reunite with his family. Standing in his way is a mysterious villain obsessed with destroying the White Dragon for good.",
+    "director": "Aaron Schoenke"
+  },
+  {
+    "id": 1715492,
+    "slug": "tmdb-1715492",
+    "title": "Shipwrecked: Nightmare at Sea",
+    "release": "2026-07-10",
+    "minutes": 90,
+    "rating": 7.18,
+    "votes": 97,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "Never-before-seen footage and survivor accounts trace the 2012 shipwreck of a luxury cruise and the disaster that ensued, in this immersive documentary.",
+    "director": "Chiara Messineo"
+  },
+  {
+    "id": 19738,
+    "slug": "tmdb-19738",
+    "title": "Revolutionary Girl Utena: The Movie",
+    "release": "2026-06-21",
+    "minutes": 86,
+    "rating": 7.4,
+    "votes": 93,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "synopsis": "In a loose retelling of the Revolutionary Girl Utena TV series, Utena Tenjou arrives at Ohtori Academy, only to be immediately swept up in a series of duels for the hand of her classmate Anthy Himemiya and the power she supposedly holds. At the same time, Utena reunites with Touga Kiryuu, a friend from her childhood who seems to know the secrets behind the duels. Utena must discover those secrets for herself, before the power that rules Ohtori claims her and her friends, new and old.",
+    "director": "Kunihiko Ikuhara"
+  },
+  {
+    "id": 1128614,
+    "slug": "tmdb-1128614",
+    "title": "A Nice Indian Boy",
+    "release": "2025-04-04",
+    "minutes": 96,
+    "rating": 7.174,
+    "votes": 92,
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "synopsis": "When Naveen brings his fiancé Jay home to meet his traditional Indian family, they must contend with accepting his white-orphan-artist boyfriend and helping them plan the Indian wedding of their dreams.",
+    "director": "Roshan Sethi"
+  },
+  {
+    "id": 1448497,
+    "slug": "tmdb-1448497",
+    "title": "Ocean with David Attenborough",
+    "release": "2025-05-08",
+    "minutes": 85,
+    "rating": 8.2,
+    "votes": 90,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "David Attenborough takes viewers on a breathtaking journey showing there is nowhere more vital for our survival, more full of life, wonder, or surprise, than the ocean. Through spectacular sequences featuring coral reefs, kelp forests and the open ocean, Attenborough shares why a healthy ocean keeps the entire planet stable and flourishing.",
+    "director": "Colin Butfield, Toby Nowlan, Keith Scholey"
+  },
+  {
+    "id": 1616131,
+    "slug": "tmdb-1616131",
+    "title": "A Child of My Own",
+    "release": "2026-08-07",
+    "minutes": 96,
+    "rating": 8.661,
+    "votes": 87,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "Desperate for a baby and burdened by family and societal expectations, a woman fakes a pregnancy and gets tangled in a crime.",
+    "director": "Maite Alberdi"
+  },
+  {
+    "id": 1370123,
+    "slug": "tmdb-1370123",
+    "title": "Aida, the Movie",
+    "release": "2026-02-06",
+    "minutes": 98,
+    "rating": 6.767,
+    "votes": 86,
+    "genres": [
+      "Comedy"
+    ],
+    "synopsis": "The film deals with the filming of an episode of the series with storylines that take place both within the fiction with the characters of 'Aída' and outside of it with the actors themselves and their relationships, which reflects on topics such as the limits of comedy, the work of a comedian and fame.",
+    "director": "Paco León"
+  },
+  {
+    "id": 1636891,
+    "slug": "tmdb-1636891",
+    "title": "Mexicali",
+    "release": "2026-03-13",
+    "minutes": 99,
+    "rating": 7.6,
+    "votes": 85,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "synopsis": "A former special forces contractor is forced out of retirement as an avocado farmer in Mexico when local gangsters try to force him and his family off their farm.",
+    "director": "Luke LaFontaine"
+  },
+  {
+    "id": 1596291,
+    "slug": "tmdb-1596291",
+    "title": "Queen of Chess",
+    "release": "2026-02-06",
+    "minutes": 93,
+    "rating": 7.588,
+    "votes": 85,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "A Hungarian girl dreams of conquering international men’s chess. After a 15-year battle against world champion Garry Kasparov and her domineering father, Judit Polgár revolutionizes the sport’s patriarchal culture to become one of the greatest chess prodigies in history and the greatest woman chess player of all time.",
+    "director": "Rory Kennedy"
+  },
+  {
+    "id": 676685,
+    "slug": "tmdb-676685",
+    "title": "Panda Bear in Africa",
+    "release": "2025-01-17",
+    "minutes": 94,
+    "rating": 7.1,
+    "votes": 85,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "synopsis": "A young adventurous panda travels from China to Africa to rescue his best friend, Jielong the Dragon, who has been kidnapped. On his journey, he discovers a strange amazing new world of mountains, deserts and jungles.",
+    "director": "Karsten Kiilerich, Richard Claus"
+  },
+  {
+    "id": 1512623,
+    "slug": "tmdb-1512623",
+    "title": "Risqué",
+    "release": "2025-08-01",
+    "minutes": 91,
+    "rating": 7.435,
+    "votes": 84,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "synopsis": "Fired from a strip club, a vengeful dancer masterminds a high-stakes heist with fellow strippers to take down the corrupt boss and the men who underestimate them.",
+    "director": "Tony Dean Smith"
+  },
+  {
+    "id": 1142414,
+    "slug": "tmdb-1142414",
+    "title": "Cheat",
+    "release": "2025-01-24",
+    "minutes": 85,
+    "rating": 7.096,
+    "votes": 83,
+    "genres": [
+      "Thriller",
+      "Horror"
+    ],
+    "synopsis": "On the surface it's believed to be another urban legend - a supernatural being from the afterlife is violently killing anyone who cheats on their significant other in the small college town of Silvercreek, Pennsylvania. But the town's unusually high suicide rate is finally convincing both locals and college students that everything is not as it seems. When Maeve - a female college student - sleeps with Charlie, the married man of the host family she is staying with, both sense the deadly curse is closing in on them. Unable to get anyone to believe them, Maeve and Charlie seek out a local history student to help find answers and figure out a way to defend themselves. It all comes undone, however, as several people are horrifically killed by the savage being - one-by-one at a rapid pace. Eventually, Maeve, Charlie and the few survivors band together in an attempt to defeat the monster once and for all.",
+    "director": "Nick Psinakis, Kevin Ignatius"
+  },
+  {
+    "id": 1517123,
+    "slug": "tmdb-1517123",
+    "title": "On the Road",
+    "release": "2026-09-03",
+    "minutes": 93,
+    "rating": 8.3,
+    "votes": 82,
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Crime"
+    ],
+    "synopsis": "Veneno, a rebellious young drifter, frequents roadside diners where he sleeps with truck drivers. Urgently needing a ride, he meets Muñeco, a hard-edged driver who keeps to himself. He convinces Muñeco to take him deep into the hyper-masculine world of long-haul trucking across the north of Mexico. As they travel together and an unexpected intimacy builds between them, shadows from Veneno’s past resurface, putting both their lives at risk.",
+    "director": "David Pablos"
+  },
+  {
+    "id": 1495723,
+    "slug": "tmdb-1495723",
+    "title": "Abandoned Man",
+    "release": "2025-08-22",
+    "minutes": 91,
+    "rating": 7.3,
+    "votes": 81,
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "After serving time in prison for his brother's crime, a man warily reunites with family, finding hope and healing in a life-changing bond with his niece.",
+    "director": "Çağrı Vila Lostuvalı"
+  },
+  {
+    "id": 1211442,
+    "slug": "tmdb-1211442",
+    "title": "Rebuilding",
+    "release": "2025-11-14",
+    "minutes": 96,
+    "rating": 6.556,
+    "votes": 81,
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "After wildfires take his ranch, a cowboy named Dusty winds up in a FEMA camp, finding community with others who lost homes, including his daughter and ex-wife.",
+    "director": "Max Walker-Silverman"
+  },
+  {
+    "id": 1176962,
+    "slug": "tmdb-1176962",
+    "title": "Rose",
+    "release": "2026-12-11",
+    "minutes": 94,
+    "rating": 7.669,
+    "votes": 80,
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "synopsis": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning.",
+    "director": "Markus Schleinzer"
+  },
+  {
+    "id": 1107216,
+    "slug": "tmdb-1107216",
+    "title": "Pets on a Train",
+    "release": "2025-10-17",
+    "minutes": 86,
+    "rating": 7.2,
+    "votes": 78,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Adventure",
+      "Family"
+    ],
+    "synopsis": "When a train unexpectedly starts up, taking only pets with it, the animals discover that Hans, a badger with a grudge is behind it all. While the crash seems inevitable, the animals can count on Falcon, a roguish Raccoon who will do anything to save them.",
+    "director": "Benoît Daffis, Jean-Christian Tassy"
+  },
+  {
+    "id": 65649,
+    "slug": "tmdb-65649",
+    "title": "Tiger on the Beat",
+    "release": "2025-12-10",
+    "minutes": 94,
+    "rating": 6.506,
+    "votes": 77,
+    "genres": [
+      "Action",
+      "Crime",
+      "Comedy",
+      "Drama",
+      "Thriller"
+    ],
+    "synopsis": "A seasoned cop and his rookie partner try to solve the murder of a heroin trafficker.",
+    "director": "Lau Kar-leung"
+  },
+  {
+    "id": 1601195,
+    "slug": "tmdb-1601195",
+    "title": "Dave Chappelle: The Unstoppable...",
+    "release": "2025-12-19",
+    "minutes": 75,
+    "rating": 6.678,
+    "votes": 76,
+    "genres": [
+      "Comedy"
+    ],
+    "synopsis": "Facing a world gone sideways, comedy icon Dave Chappelle delivers bold truths and potent punchlines in this no-holds-barred special.",
+    "director": "Rikki Hughes"
+  },
+  {
+    "id": 1429299,
+    "slug": "tmdb-1429299",
+    "title": "With You in the Future",
+    "release": "2025-02-07",
+    "minutes": 91,
+    "rating": 8.2,
+    "votes": 75,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "synopsis": "Carlos and Elena are about to sign a divorce when they receive an unexpected gift that will allow them to travel back in time. Back in the '90s, that nostalgic era of leather jackets, rowdy hairstyles and pop-rock, they will seek to change their destiny.",
+    "director": "Roberto Girault"
+  },
+  {
+    "id": 1417677,
+    "slug": "tmdb-1417677",
+    "title": "Bill Burr: Drop Dead Years",
+    "release": "2025-03-14",
+    "minutes": 69,
+    "rating": 7.2,
+    "votes": 73,
+    "genres": [
+      "Comedy",
+      "TV Movie"
+    ],
+    "synopsis": "In what might be his most personal and introspective hour yet, Bill offers hilarious takes on everything from male sadness to dating advice.",
+    "director": "Ben Tishler"
+  },
+  {
+    "id": 1550785,
+    "slug": "tmdb-1550785",
+    "title": "My Father, the BTK Killer",
+    "release": "2025-10-10",
+    "minutes": 94,
+    "rating": 6.771,
+    "votes": 72,
+    "genres": [
+      "Crime",
+      "Documentary"
+    ],
+    "synopsis": "Raised by a man leading a monstrous double life, the daughter of the BTK serial killer shares her chilling story.",
+    "director": "Skye Borgman"
+  },
+  {
+    "id": 1477104,
+    "slug": "tmdb-1477104",
+    "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+    "release": "2026-09-17",
+    "minutes": 81,
+    "rating": 7.243,
+    "votes": 72,
+    "genres": [
+      "Animation",
+      "Science Fiction",
+      "Comedy",
+      "Family"
+    ],
+    "synopsis": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go awry when a wild beast appears in the woods.",
+    "director": "Steve Cox, Matthew Walker"
+  },
+  {
+    "id": 1316147,
+    "slug": "tmdb-1316147",
+    "title": "Grand Prix of Europe",
+    "release": "2025-08-22",
+    "minutes": 98,
+    "rating": 7.1,
+    "votes": 72,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "synopsis": "Edda, a young mouse and the daughter of fairground operator Erwin, dreams of becoming a race car driver. Ahead of the 50th anniversary of the European Grand Prix, Edda gets the opportunity to meet her idol, racing star Ed, and to help her father save his failing business. But to do so, she'll have to get behind the wheel herself.",
+    "director": "Waldemar Fast"
+  },
+  {
+    "id": 1506560,
+    "slug": "tmdb-1506560",
+    "title": "Clash of the Thundermans",
+    "release": "2026-09-03",
+    "minutes": 72,
+    "rating": 6.5,
+    "votes": 71,
+    "genres": [
+      "TV Movie",
+      "Family",
+      "Action",
+      "Science Fiction"
+    ],
+    "synopsis": "When Chloe develops a destructive new superpower, the Hero League orders her to an elite boarding school for superheroes to learn control of her abilities. Faced with the prospect of sending Chloe away for years, the Thundermans split apart, with Phoebe, Barb and Billy taking her into hiding. Max, Hank, and Nora track their rogue family members, until the two factions face off against each other in a full-on battle for the Thundermans’ future.",
+    "director": "Trevor Kirschner"
+  },
+  {
+    "id": 1283320,
+    "slug": "tmdb-1283320",
+    "title": "Urchin",
+    "release": "2025-10-03",
+    "minutes": 99,
+    "rating": 6.768,
+    "votes": 71,
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "Mike, a rough sleeper in London, is trapped in a cycle of self-destruction as he attempts to turn his life around. Along the way, he encounters unexpected chances for a fresh start.",
+    "director": "Harris Dickinson"
+  },
+  {
+    "id": 1146058,
+    "slug": "tmdb-1146058",
+    "title": "The Pout-Pout Fish",
+    "release": "2026-01-01",
+    "minutes": 91,
+    "rating": 7.197,
+    "votes": 71,
+    "genres": [
+      "Animation",
+      "Family",
+      "Adventure",
+      "Comedy"
+    ],
+    "synopsis": "Living on a rundown shipwreck, Mr. Fish one day discovers a hyperactive young sea dragon Pip – who had mistaken his home for a junkyard – pilfering his belongings. The heated argument that ensues leaves both their houses in ruin. But there is hope! Embarking on a seemingly impossible quest in search of the mythical 'Shimmer' to grant them a wish, there’s only one problem: someone else is on the hunt...",
+    "director": "Ricard Cussó"
+  },
+  {
+    "id": 1451867,
+    "slug": "tmdb-1451867",
+    "title": "Ghost Elephants",
+    "release": "2026-02-27",
+    "minutes": 99,
+    "rating": 7.7,
+    "votes": 70,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "In Angola's mist-shrouded highlands, three KhoiSan master trackers embark on a spiritual quest to rediscover the legendary \"ghost elephants\" of Lisima, creatures presumed lost but remembered in ancestral trance, ritual, and memory.",
+    "director": "Werner Herzog"
+  },
+  {
+    "id": 1308619,
+    "slug": "tmdb-1308619",
+    "title": "Jaws @ 50: The Definitive Inside Story",
+    "release": "2025-07-11",
+    "minutes": 88,
+    "rating": 7.479,
+    "votes": 70,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "The authorized documentary celebrating the film that redefined Hollywood, 50 years after its premiere. Featuring rare archival footage and interviews with acclaimed Hollywood directors alongside Steven Spielberg, top shark scientists, and conservationists, the film uncovers the behind-the-scenes chaos and how the film launched the summer blockbuster, inspired a new wave of filmmakers, and paved the way for shark conservation that continues today.",
+    "director": "Laurent Bouzereau"
+  },
+  {
+    "id": 1327766,
+    "slug": "tmdb-1327766",
+    "title": "The Heart Knows",
+    "release": "2025-05-30",
+    "minutes": 89,
+    "rating": 6.725,
+    "votes": 69,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "synopsis": "After a heart transplant, Manuel feels a personality shift and explores his donor's life, leading him to meet the widowed Vale and her community.",
+    "director": "Marcos Carnevale"
+  },
+  {
+    "id": 1314829,
+    "slug": "tmdb-1314829",
+    "title": "Monkey’s Magic Merry Go Round",
+    "release": "2026-05-14",
+    "minutes": 91,
+    "rating": 7.243,
+    "votes": 70,
+    "genres": [
+      "Horror"
+    ],
+    "synopsis": "After a mysterious bout of amnesia, a beloved children’s television host struggles to piece together his fractured memories, only to find his once-cheerful puppet co-stars behaving with sinister intent. As reality unravels, the line between performance and nightmare begins to blur.",
+    "director": "Aidan Leary"
+  },
+  {
+    "id": 1374686,
+    "slug": "tmdb-1374686",
+    "title": "Light of the World",
+    "release": "2025-09-04",
+    "minutes": 84,
+    "rating": 8.9,
+    "votes": 68,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Family"
+    ],
+    "synopsis": "It's 30 AD and everyone is expectantly awaiting the coming Messiah. While Jesus isn't exactly what they imagined, there is something special about this man. Soon, John, James, Andrew, Peter, and others begin to follow Jesus on an unexpected adventure. This beautifully animated story of Jesus is told through the eyes of his beloved young friend, the Apostle John.",
+    "director": "Tom Bancroft, John J. Schafer"
+  },
+  {
+    "id": 1178602,
+    "slug": "tmdb-1178602",
+    "title": "Miroirs No. 3",
+    "release": "2026-03-20",
+    "minutes": 86,
+    "rating": 6.684,
+    "votes": 68,
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "synopsis": "After a car crash kills her boyfriend, piano student Laura is taken in by Betty, who witnessed the accident. Living with Betty's family brings comfort, but Laura starts questioning their intentions as time passes.",
+    "director": "Christian Petzold"
+  },
+  {
+    "id": 1104937,
+    "slug": "tmdb-1104937",
+    "title": "Kill the Jockey",
+    "release": "2025-07-02",
+    "minutes": 96,
+    "rating": 6.7,
+    "votes": 68,
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "synopsis": "Remo's self-destructive behavior overshadows his talent. Abril, an upcoming jockey, is pregnant with Remo's baby and has to decide between the child or continuing to race. They both race for Sirena, a businessman who saved Remo's life in the past but now is determined to find him, dead or alive.",
+    "director": "Luis Ortega"
+  },
+  {
+    "id": 1358305,
+    "slug": "tmdb-1358305",
+    "title": "A Tooth Fairy Tale",
+    "release": "2025-05-02",
+    "minutes": 88,
+    "rating": 8.5,
+    "votes": 67,
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Family"
+    ],
+    "synopsis": "Van, the brave son of a tooth fairy leader, meets the goblins girl Gemma on his first mission. Despite the myths about ancient disputes between fairies and goblins, they share common values. When the greedy Spider Queen threatens both tribes, they must work together.",
+    "director": "Michael Johnson"
+  },
+  {
+    "id": 1497970,
+    "slug": "tmdb-1497970",
+    "title": "Tom and Jerry: Forbidden Compass",
+    "release": "2026-05-22",
+    "minutes": 99,
+    "rating": 6.515,
+    "votes": 65,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Adventure",
+      "Fantasy"
+    ],
+    "synopsis": "During a chase inside a museum, Tom and Jerry find an ancient magical compass and end up being transported through time. Lost in a distant era, they will need to work together to find a way back home.",
+    "director": "Zhang Gang"
+  },
+  {
+    "id": 1184941,
+    "slug": "tmdb-1184941",
+    "title": "Blue Heron",
+    "release": "2026-04-17",
+    "minutes": 91,
+    "rating": 6.8,
+    "votes": 65,
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "A family of six's fresh start on 1990s Vancouver Island unravels as their youngest child, Sasha, witnesses the increasingly dangerous behavior of her older brother, Jeremy.",
+    "director": "Sophy Romvari"
+  },
+  {
+    "id": 1678844,
+    "slug": "tmdb-1678844",
+    "title": "The Bus: A French Football Mutiny",
+    "release": "2026-05-13",
+    "minutes": 81,
+    "rating": 6.857,
+    "votes": 63,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "This documentary revisits the French football team's controversial 2010 World Cup and the bus strike that sparked global headlines and national outrage.",
+    "director": "Jérôme Fritel, Christophe Astruc"
+  },
+  {
+    "id": 1293167,
+    "slug": "tmdb-1293167",
+    "title": "Exit Protocol",
+    "release": "2025-11-07",
+    "minutes": 84,
+    "rating": 6.746,
+    "votes": 63,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "An assassin whose specialty is killing other assassins trying to get out of the business decides to try to get out himself and must then team up with his former mark to escape the hired killers now gunning for them both.",
+    "director": "Shane Dax Taylor"
+  },
+  {
+    "id": 1629369,
+    "slug": "tmdb-1629369",
+    "title": "The Truth and Tragedy of Moriah Wilson",
+    "release": "2026-04-03",
+    "minutes": 97,
+    "rating": 7.406,
+    "votes": 64,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "synopsis": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
+    "director": "Marina Zenovich"
+  },
+  {
+    "id": 1562642,
+    "slug": "tmdb-1562642",
+    "title": "Ghost Soldier",
+    "release": "2026-11-11",
+    "minutes": 90,
+    "rating": 8.363,
+    "votes": 62,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+    "director": "William Eubank"
+  },
+  {
+    "id": 1551003,
+    "slug": "tmdb-1551003",
+    "title": "R.L. Stine's Pumpkinhead",
+    "release": "2025-10-17",
+    "minutes": 91,
+    "rating": 6.5,
+    "votes": 62,
+    "genres": [
+      "Horror",
+      "Fantasy"
+    ],
+    "synopsis": "When his brother disappears and everyone forgets he existed, Sam must unravel the mystery before Finn is gone forever.",
+    "director": "Jem Garrard"
+  },
+  {
+    "id": 22914,
+    "slug": "tmdb-22914",
+    "title": "Gundam Wing: The Endless Waltz",
+    "release": "2026-01-12",
+    "minutes": 90,
+    "rating": 7.379,
+    "votes": 62,
+    "genres": [
+      "Drama",
+      "Animation",
+      "Science Fiction"
+    ],
+    "synopsis": "After Colony (A.C.) 196, one year following the end of the battles between the Earth Sphere and the space colonies, peace has spread throughout. The Gundam pilots find themselves attempting to rebuild their lives. No longer having need of their weapons of war, their Gundams are sent into the sun to be destroyed. But suddenly, Relena Darlian, now a high-ranking government official, is kidnapped by a colony with aspirations of total dominance. The pilots and their allies find themselves called into action once again. The Endless Waltz has resumed...",
+    "director": "Yasunao Aoki"
+  },
+  {
+    "id": 1455132,
+    "slug": "tmdb-1455132",
+    "title": "Oklahoma City Bombing: American Terror",
+    "release": "2025-04-18",
+    "minutes": 85,
+    "rating": 6.828,
+    "votes": 61,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "synopsis": "This gripping documentary revisits the shocking 1995 bombing of an Oklahoma City federal building, the deadliest act of domestic terrorism in US history.",
+    "director": "Greg Tillman"
+  },
+  {
+    "id": 1432605,
+    "slug": "tmdb-1432605",
+    "title": "My Father's Shadow",
+    "release": "2026-02-06",
+    "minutes": 93,
+    "rating": 7.18,
+    "votes": 61,
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "Two young brothers explore Lagos with their estranged father during the 1993 Nigerian election crisis, witnessing both the city's magnitude and their father's daily struggles as political unrest threatens their journey home.",
+    "director": "Akinola Davies Jr."
+  },
+  {
+    "id": 1363282,
+    "slug": "tmdb-1363282",
+    "title": "The Carman Family Deaths",
+    "release": "2025-11-19",
+    "minutes": 91,
+    "rating": 6.951,
+    "votes": 61,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "synopsis": "A young man's dramatic rescue at sea spirals into accusations he murdered two members of his wealthy New England family.",
+    "director": "Yon Motskin"
+  },
+  {
+    "id": 1340102,
+    "slug": "tmdb-1340102",
+    "title": "Lion Fist",
+    "release": "2026-09-14",
+    "minutes": 91,
+    "rating": 7.142,
+    "votes": 60,
+    "genres": [
+      "Action"
+    ],
+    "synopsis": "Martial arts fighter Joe goes to prison for four years and takes his wife's blame for a drug bust. After his release, he learns that his son needs expensive surgery because of a life-threatening tumor. Joe's only chance to save him: a brutal all-styles tournament with a $100,000 prize.",
+    "director": "Taim M. Adams"
+  },
+  {
+    "id": 1136558,
+    "slug": "tmdb-1136558",
+    "title": "Best Wishes to All",
+    "release": "2025-06-13",
+    "minutes": 89,
+    "rating": 6.669,
+    "votes": 59,
+    "genres": [
+      "Horror",
+      "Drama"
+    ],
+    "synopsis": "A young woman's visit to her grandparents' home leads to the discovery of what's brought them happiness, a revelation that will lead her to question her choices, sanity and reality itself.",
+    "director": "Yûta Shimotsu"
+  },
+  {
+    "id": 1601243,
+    "slug": "tmdb-1601243",
+    "title": "Oscar Shaw",
+    "release": "2026-01-09",
+    "minutes": 93,
+    "rating": 7.096,
+    "votes": 57,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller",
+      "Western"
+    ],
+    "synopsis": "After retiring from the police force, a relentless detective haunted by the tragic loss of his closest friend sets out on a perilous quest for vengeance, seeking redemption and fighting to restore justice to the streets he once swore to protect.",
+    "director": "R. Ellis Frazier, Justin Nesbitt"
+  },
+  {
+    "id": 1594516,
+    "slug": "tmdb-1594516",
+    "title": "Holiday Ever After: A Disney World Wish Come True",
+    "release": "2026-11-29",
+    "minutes": 85,
+    "rating": 7.357,
+    "votes": 56,
+    "genres": [
+      "Romance",
+      "Comedy",
+      "TV Movie"
+    ],
+    "synopsis": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after.",
+    "director": "Ryan Landels"
+  },
+  {
+    "id": 1400382,
+    "slug": "tmdb-1400382",
+    "title": "Predators",
+    "release": "2025-09-19",
+    "minutes": 97,
+    "rating": 6.732,
+    "votes": 56,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "synopsis": "In the mid-aughts, Dateline NBC's To Catch a Predator drew millions of weekly viewers to watch sting operations: men planning to meet minors for sex would instead be confronted by polished host Chris Hansen, then by the police — all on hidden camera.",
+    "director": "David Osit"
+  },
+  {
+    "id": 1513598,
+    "slug": "tmdb-1513598",
+    "title": "Stolen: Heist of the Century",
+    "release": "2025-08-08",
+    "minutes": 96,
+    "rating": 7.045,
+    "votes": 55,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "synopsis": "Antwerp, 2003. A gang of thieves rob the impenetrable Diamond Center. Who was behind one of the world's biggest heists - and how did they pull it off?",
+    "director": "Mark Lewis"
+  },
+  {
+    "id": 1442440,
+    "slug": "tmdb-1442440",
+    "title": "Con Mum",
+    "release": "2025-03-25",
+    "minutes": 88,
+    "rating": 6.764,
+    "votes": 55,
+    "genres": [
+      "Documentary",
+      "Crime"
+    ],
+    "synopsis": "A chef's life is upended when a jet-setting, champagne-sipping, hotel-hopping woman claims to be his long-lost mother.",
+    "director": "Nick Green"
+  },
+  {
+    "id": 1426451,
+    "slug": "tmdb-1426451",
+    "title": "Risa and the Wind Phone",
+    "release": "2026-12-01",
+    "minutes": 97,
+    "rating": 8.282,
+    "votes": 55,
+    "genres": [
+      "Drama",
+      "Fantasy"
+    ],
+    "synopsis": "Risa, after her father's death, discovers she has the ability to communicate with him from beyond the grave. As she explores this supernatural connection, she faces emotional challenges and family secrets that will test her faith in what she thought was possible.",
+    "director": "Juan Cabral"
+  },
+  {
+    "id": 1119537,
+    "slug": "tmdb-1119537",
+    "title": "Love Letters",
+    "release": "2026-05-15",
+    "minutes": 97,
+    "rating": 7.645,
+    "votes": 55,
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "synopsis": "Céline, 32, is expecting her first child. But Céline is not pregnant. In three months, it is Nadia, her wife, who will give birth to their daughter.",
+    "director": "Alice Douard"
+  },
+  {
+    "id": 1623125,
+    "slug": "tmdb-1623125",
+    "title": "A Gorilla Story: Told by David Attenborough",
+    "release": "2026-04-17",
+    "minutes": 78,
+    "rating": 8,
+    "votes": 54,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "Veteran naturalist Sir David Attenborough tells the story of a remarkable group of gorillas, from his first encounter in the '70s to the present day.",
+    "director": "James Reed"
+  },
+  {
+    "id": 1482168,
+    "slug": "tmdb-1482168",
+    "title": "The Rise of the Red Hot Chili Peppers: Our Brother, Hillel",
+    "release": "2026-03-20",
+    "minutes": 95,
+    "rating": 7.185,
+    "votes": 54,
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "synopsis": "Explore the formative years of the Red Hot Chili Peppers and the profound influence of original bandmate Hillel Slovak.",
+    "director": "Ben Feldman"
+  },
+  {
+    "id": 1214130,
+    "slug": "tmdb-1214130",
+    "title": "Stitch Head",
+    "release": "2025-10-29",
+    "minutes": 91,
+    "rating": 7.1,
+    "votes": 53,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family",
+      "Comedy"
+    ],
+    "synopsis": "A mad scientist ignores each of his creations when he shifts his attention to the next monster. His first creation, Stitch Head, searching for purpose, takes it upon himself to look after all the other monsters.",
+    "director": "Steve Hudson"
+  },
+  {
+    "id": 1584619,
+    "slug": "tmdb-1584619",
+    "title": "Murder in Monaco",
+    "release": "2025-12-17",
+    "minutes": 90,
+    "rating": 6.548,
+    "votes": 52,
+    "genres": [
+      "Crime",
+      "Documentary"
+    ],
+    "synopsis": "Monaco, 1999. One of the world's richest men dies in his penthouse. This documentary unpacks the mysterious murder of billionaire banker, Edmond Safra.",
+    "director": "Hodges Usry"
+  },
+  {
+    "id": 1458099,
+    "slug": "tmdb-1458099",
+    "title": "The Only Living Pickpocket in New York",
+    "release": "2026-10-16",
+    "minutes": 89,
+    "rating": 7.5,
+    "votes": 50,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "synopsis": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+    "director": "Noah Segan"
+  },
+  {
+    "id": 1758536,
+    "slug": "tmdb-1758536",
+    "title": "The Widower: 'Til Death Do Us Part",
+    "release": "2026-09-30",
+    "minutes": 91,
+    "rating": 6.615,
+    "votes": 52,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "A journalist and a detective uncover the truth about a killer whose charm masked a trail of failed marriages and suspicious deaths.",
+    "director": "Chris Smith"
+  },
+  {
+    "id": 1409853,
+    "slug": "tmdb-1409853",
+    "title": "Neglected",
+    "release": "2026-05-01",
+    "minutes": 92,
+    "rating": 6.5,
+    "votes": 51,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "Detective Shaw is about to retire when he finds out on his last day of work that a serial killer has buried his son alive. He then races against the clock to solve three murders and find his son’s location before he runs out of air.",
+    "director": "David Lipper"
+  },
+  {
+    "id": 1499984,
+    "slug": "tmdb-1499984",
+    "title": "Gladiator Underground",
+    "release": "2025-08-22",
+    "minutes": 91,
+    "rating": 7.67,
+    "votes": 50,
+    "genres": [
+      "Action"
+    ],
+    "synopsis": "Two brothers compete in the world's deadliest underground fighting tournament, where they must decide whether to play by the rules or to cast their honor aside and team up to bring down the dark syndicate running the tournament.",
+    "director": "Chaya Supannarat"
+  },
+  {
+    "id": 1382513,
+    "slug": "tmdb-1382513",
+    "title": "Hen",
+    "release": "2026-05-22",
+    "minutes": 96,
+    "rating": 6.9,
+    "votes": 50,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama",
+      "Thriller"
+    ],
+    "synopsis": "Escaping from a chicken farm, a hen finds refuge in the courtyard of a crumbling restaurant. There, she discovers love, confronts the pecking order, and fights to protect her eggs from a greedy owner. Her droll yet touching quest for motherhood mirrors the messy compromises and silent struggles of human lives.",
+    "director": "György Pálfi"
+  },
+  {
+    "id": 1079310,
+    "slug": "tmdb-1079310",
+    "title": "Holy Cow",
+    "release": "2025-04-11",
+    "minutes": 92,
+    "rating": 6.902,
+    "votes": 352,
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "synopsis": "In the western part of the French Alps: After the drunk driving death of his father, 18-year-old Totone must look after his younger sister. He pursues a €30k Comté cheese award he has no hope of winning. Good thing Marie-Lise takes a liking for him!",
+    "director": "Louise Courvoisier"
+  },
+  {
+    "id": 842859,
+    "slug": "tmdb-842859",
+    "title": "The Most Precious of Cargoes",
+    "release": "2025-04-04",
+    "minutes": 81,
+    "rating": 7.709,
+    "votes": 213,
+    "genres": [
+      "Animation",
+      "Drama",
+      "History"
+    ],
+    "synopsis": "During a war that plagues everything around, a lumberjack's wife finds an abandoned baby girl. This meeting transforms the lives of the couple and those whose destinies intertwine with that of the child.",
+    "director": "Michel Hazanavicius"
+  },
+  {
+    "id": 1496491,
+    "slug": "tmdb-1496491",
+    "title": "Comédie-Française",
+    "release": "2026-10-09",
+    "minutes": 75,
+    "rating": 6.631,
+    "votes": 134,
+    "genres": [
+      "Comedy"
+    ],
+    "synopsis": "At the Comédie-Française, there is one golden rule: the play is never canceled. Unfortunately for Nina, everything else is—just three hours before the premiere of her first staging. An actor is stuck on a train, tensions explode, equipment breaks down, egos clash, and panic sets in. With no way out and time slipping away, Nina must hold the show together at all costs. Will she make it until the curtain rises?",
+    "director": "Bertrand Usclat, Martin Darondeau"
+  },
+  {
+    "id": 1172265,
+    "slug": "tmdb-1172265",
+    "title": "The Blue Trail",
+    "release": "2026-04-17",
+    "minutes": 86,
+    "rating": 6.9,
+    "votes": 125,
+    "genres": [
+      "Drama",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "synopsis": "To maximize economic productivity, the Brazilian government orders elderly people to move to remote housing colonies. A 77-year-old woman refuses and embarks on a journey through the Amazon that will change her destiny forever.",
+    "director": "Gabriel Mascaro"
+  },
+  {
+    "id": 1187326,
+    "slug": "tmdb-1187326",
+    "title": "Tad and The Magic Lamp",
+    "release": "2026-09-11",
+    "minutes": 94,
+    "rating": 8.27,
+    "votes": 122,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "synopsis": "Tadeo, his girlfriend Sara, and his friends Momia, Jeff, and Belzoni embark on an adventure after Tadeo accidentally unleashes an ancient spell.",
+    "director": "Enrique Gato"
+  },
+  {
+    "id": 1482547,
+    "slug": "tmdb-1482547",
+    "title": "Zip Wire",
+    "release": "2026-08-31",
+    "minutes": 95,
+    "rating": 7.4,
+    "votes": 109,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "synopsis": "When her ground-breaking pharmaceutical discovery is stolen and partner murdered, researcher Amy must face her fear of heights to escape nefarious attackers, with the only path to salvation being a treacherous aerial runway. To outsmart the mysterious hostiles, she has to summon every ounce of courage to protect the world-changing scientific discovery — and herself — before it's too late.",
+    "director": "Howard J. Ford"
+  },
+  {
+    "id": 1313229,
+    "slug": "tmdb-1313229",
+    "title": "Nino",
+    "release": "2026-06-19",
+    "minutes": 96,
+    "rating": 7.4,
+    "votes": 105,
+    "genres": [
+      "Drama"
+    ],
+    "synopsis": "Nino is a young man on a journey to reconnect with the world and himself in the streets of Paris, following the suggestion of his doctors. In three days, he will face a major challenge.",
+    "director": "Pauline Loquès"
+  },
+  {
+    "id": 1293162,
+    "slug": "tmdb-1293162",
+    "title": "Thieves Highway",
+    "release": "2025-11-07",
+    "minutes": 83,
+    "rating": 7.533,
+    "votes": 93,
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Western",
+      "Action"
+    ],
+    "synopsis": "After discovering a plot to haul stolen cattle in the middle of nowhere, a desperate and isolated lawman becomes the only thing standing between a group of dangerous rustlers and a clear run to the border.",
+    "director": "Jesse V. Johnson"
+  },
+  {
+    "id": 334557,
+    "slug": "tmdb-334557",
+    "title": "Port of Call",
+    "release": "2025-12-15",
+    "minutes": 98,
+    "rating": 6.577,
+    "votes": 84,
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Mystery"
+    ],
+    "synopsis": "Based on a real murder case where a dismembered corpse of a murdered 16-year-old prostitute girl was found in Hong Kong in 2008.",
+    "director": "Philip Yung Chi-kwong"
+  },
+  {
+    "id": 1094473,
+    "slug": "tmdb-1094473",
+    "title": "Bambi: A Tale of Life in the Woods",
+    "release": "2025-08-15",
+    "minutes": 78,
+    "rating": 6.5,
+    "votes": 83,
+    "genres": [
+      "Documentary",
+      "Family",
+      "Adventure"
+    ],
+    "synopsis": "The life of Bambi, a male roe deer, from his birth through childhood, the loss of his mother, the finding of a mate, the lessons he learns from his father, and the experience he gains about the dangers posed by human hunters in the forest.",
+    "director": "Michel Fessler"
+  },
+  {
+    "id": 1309373,
+    "slug": "tmdb-1309373",
+    "title": "Whispers in the Woods",
+    "release": "2026-11-13",
+    "minutes": 99,
+    "rating": 7.915,
+    "votes": 82,
+    "genres": [
+      "Documentary"
+    ],
+    "synopsis": "In the heart of the tranquil Vosges forests, where lynxes, bears and deer roam freely, Vincent Munier accompanies his father on his expeditions. He not only seeks to capture the visual wonders of this forest kingdom, but also aims to make its sounds audible. Every whisper of the forest is a reminder of the knowledge of nature that his father once imbued in him – knowledge that Vincent now passes on to his own son. Vincent Munier combines breathtaking footage of nature and its sounds to create a fairytale-like cinematic experience that slows time down.",
+    "director": "Vincent Munier"
+  },
+  {
+    "id": 1575535,
+    "slug": "tmdb-1575535",
+    "title": "Torment",
+    "release": "2026-10-19",
+    "minutes": 80,
+    "rating": 6.578,
+    "votes": 64,
+    "genres": [
+      "Horror"
+    ],
+    "synopsis": "An exhausted security guard is transferred to a morgue and, on their first night, discovers that the shadows and silences hide a torment from which there may be no return.",
+    "director": "Olallo Rubio"
+  },
+  {
+    "id": 1400743,
+    "slug": "tmdb-1400743",
+    "title": "DJ Ahmet",
+    "release": "2026-03-27",
+    "minutes": 97,
+    "rating": 6.912,
+    "votes": 51,
+    "genres": [
+      "Drama",
+      "Music",
+      "Comedy"
+    ],
+    "synopsis": "15-year-old Ahmet, from a remote Yuruk village in North Macedonia, finds refuge in music while navigating his father’s expectations, a conservative community, and his first experience with love — a girl already promised to someone else.",
+    "director": "Georgi M. Unkovski"
+  },
+  {
+    "id": 1312157,
+    "slug": "tmdb-1312157",
+    "title": "Somebody to Love",
+    "release": "2026-01-22",
+    "minutes": 97,
+    "rating": 7.129,
+    "votes": 607,
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "synopsis": "On a first date in Rome, the inner voices of recently separated Piero and furniture restorer Lara speak aloud, exposing the true thoughts and anxieties hidden behind their conversation.",
+    "director": "Paolo Genovese"
+  },
+  {
+    "id": 1165466,
+    "slug": "tmdb-1165466",
+    "title": "Wake Up",
+    "release": "2025-02-26",
+    "minutes": 80,
+    "rating": 6.687,
+    "votes": 155,
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Action"
+    ],
+    "synopsis": "A group of young activists set out to make an environmental statement by vandalizing a home superstore as it closes. But their plan goes terribly wrong when they become trapped inside and must face a deranged security guard with a gruesome passion for primitive hunting. As the night fills with violence and terror, the teenagers find themselves in a desperate fight for their lives.",
+    "director": "François Simard, Anouk Whissell, Yoann-Karl Whissell"
+  },
+  {
+    "id": 1003504,
+    "slug": "tmdb-1003504",
+    "title": "Bon Voyage, Marie",
+    "release": "2026-06-25",
+    "minutes": 97,
+    "rating": 7.16,
+    "votes": 125,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "synopsis": "An unexpected road trip brings a dysfunctional family together for one last journey with their elder, sparking moments of connection, joy, and reconciliation.",
+    "director": "Enya Baroux"
+  }
+]
