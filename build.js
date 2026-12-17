@@ -1,9 +1,14 @@
 import { copyFile, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { limit, members, minimumRating, minimumVotes, tmdbRating, tmdbVotes } from './selection.js';
 
-const films = JSON.parse(await readFile('data/films.json', 'utf8'));
+async function listings(path) {
+  const catalogue = JSON.parse(await readFile(path, 'utf8'));
+  return catalogue.filter(film => !film.genres.includes('Documentary'));
+}
+
+const films = await listings('data/films.json');
 if (!films.length) throw new Error('No films. Run npm run refresh.');
-const discover = JSON.parse(await readFile('data/tmdb.json', 'utf8'));
+const discover = await listings('data/tmdb.json');
 const tmdb = 'https://www.themoviedb.org';
 const credit = `<a href="${tmdb}/"><img src="tmdb.svg" width="100" height="13" alt="TMDB"></a>
   <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>`;
