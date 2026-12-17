@@ -5,6 +5,8 @@ export const members = [
 export const limit = 100;
 export const minimumRating = 3.25;
 export const minimumVotes = 500;
+export const tmdbRating = 6.5;
+export const tmdbVotes = 50;
 export const regions = ['USA', 'UK', 'Australia'];
 export const day = 86_400_000;
 
