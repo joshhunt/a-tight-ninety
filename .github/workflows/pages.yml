@@ -25,14 +25,14 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Refresh Letterboxd
+      - name: Refresh catalogue
         if: github.event_name != 'push'
         run: npm run refresh
       - run: npm run build
       - name: Save catalogue and pending discoveries
         if: github.event_name != 'push'
         run: |
-          git add -- data/films.json data/candidates.json data/posters
+          git add -- data/films.json data/candidates.json data/domestic.json data/posters
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

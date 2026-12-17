@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { setTimeout as delay } from 'node:timers/promises';
 import { load } from 'cheerio';
 import sharp from 'sharp';
+import { domestic } from './domestic.js';
 import { members, day, eligible, isRecent, maxMinutes } from './selection.js';
 
 const base = 'https://letterboxd.com';
@@ -93,17 +94,38 @@ async function trySource(fn, key) {
   }
 }
 for (const user of members) await trySource(feed, user);
-if (!discoveries.size && !lists.size) throw new Error('No recent Letterboxd entries found');
+if (!discoveries.size && !lists.size) console.warn('No recent Letterboxd entries found');
 for (const path of lists) await trySource(list, path);
 for (const [slug, source] of discoveries) {
-  if (!candidates.has(slug) && !films.has(slug)) {
+  if (films.get(slug)?.boxOfficeYear) {
+    const film = films.get(slug);
+    delete film.boxOfficeYear;
+    film.source = source;
+  }
+  if (candidates.get(slug)?.boxOfficeYear || (!candidates.has(slug) && !films.has(slug))) {
     candidates.set(slug, { source, added: now });
   }
 }
 
+// December releases can keep climbing in the previous year's chart.
+const charts = JSON.parse(await readFile('data/domestic.json', 'utf8'));
+const backfill = process.argv.includes('--backfill');
+for (let y = backfill ? 2020 : year - 1; y <= year; y++) {
+  await trySource(async chartYear => {
+    charts[chartYear] = await domestic(get, chartYear, charts[chartYear]);
+  }, y);
+  for (const slug of Object.values(charts[y] ?? {})) {
+    if (!films.has(slug) && !candidates.has(slug)) {
+      candidates.set(slug, { boxOfficeYear: y, added: now });
+    }
+  }
+}
+await writeFile('data/domestic.json', JSON.stringify(charts, null, 2) + '\n');
+
 for (const [slug, entry] of candidates) {
   const existing = films.get(slug);
-  if (existing ? !isRecent(existing, now) : now - entry.added >= 730 * day) {
+  const dropped = entry.boxOfficeYear && !Object.values(charts[entry.boxOfficeYear]).includes(slug);
+  if (dropped || (existing ? !isRecent(existing, now) : now - entry.added >= 730 * day)) {
     candidates.delete(slug);
     continue;
   }
@@ -111,16 +133,19 @@ for (const [slug, entry] of candidates) {
   await delay(500);
   try {
     const film = await movie(slug);
-    if (film && eligible(film, now)) {
+    const historical = entry.boxOfficeYear < year - 1;
+    if (film && eligible(film) && (historical ? film.release >= '2020-01-01' && Date.parse(film.release) <= now : isRecent(film, now))) {
       if (existing?.image !== film.image) {
         if (new URL(film.image).origin !== 'https://a.ltrbxd.com') throw new Error('Unknown poster host');
         const original = await (await get(film.image)).arrayBuffer();
         const poster = await sharp(original).resize(540, 810).webp({ quality: 82 }).toBuffer();
         await writeFile(`data/posters/${slug}.webp`, poster);
       }
-      films.set(slug, { ...film, source: entry.source });
+      const origin = entry.source ? { source: entry.source } : { boxOfficeYear: entry.boxOfficeYear };
+      films.set(slug, { ...film, ...origin });
     }
-    entry.next = now + (film ? 7 : 30) * day;
+    if (historical) candidates.delete(slug);
+    else entry.next = now + (film ? 7 : 30) * day;
   } catch (error) {
     console.warn(slug, error.message);
   }

@@ -1,5 +1,6 @@
 import { copyFile, cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { defaultLimit, maxMinutes, members, minimumRating, minimumVotes } from './selection.js';
+import runtimes from './runtimes.js';
 
 async function listings(path) {
   const catalogue = JSON.parse(await readFile(path, 'utf8'));
@@ -12,6 +13,7 @@ const lb = 'https://letterboxd.com';
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const icons = {
   info: '<circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.5v.1"/>',
+  trend: '<path d="M3 3v18h18M6 15l5-6 4 3 6-8"/>',
   shuffle: '<path d="M3 6h2c6 0 8 12 14 12h2m-4-4 4 4-4 4M3 18h2c2 0 3-1 4.5-3m5-6C16 7 17 6 19 6h2m-4-4 4 4-4 4"/>',
   chevron: '<path d="m6 9 6 6 6-6"/>',
   grid: '<g fill="currentColor" stroke="none"><rect x="2" y="2" width="8.5" height="8.5" rx="1.5"/><rect x="13.5" y="2" width="8.5" height="8.5" rx="1.5"/><rect x="2" y="13.5" width="8.5" height="8.5" rx="1.5"/><rect x="13.5" y="13.5" width="8.5" height="8.5" rx="1.5"/></g>',
@@ -56,7 +58,9 @@ function details(f) {
         <p>${escape(f.synopsis)}</p>
         ${f.director ? `<p>Directed by ${escape(f.director)}</p>` : ''}
         <a class="action" href="${lb}/film/${f.slug}/">View on Letterboxd ${icon('external')}</a>
-        <p class="source">From <a href="${lb}${escape(f.source)}">@${escape(f.source.split('/')[1])}’s ${f.source.includes('/list/') ? 'list' : 'diary'}</a></p>
+        <p class="source">${f.boxOfficeYear
+          ? `<a href="https://www.boxofficemojo.com/year/${f.boxOfficeYear}/?grossesOption=totalGrosses">${f.boxOfficeYear} domestic box office top 10</a>`
+          : `From <a href="${lb}${escape(f.source)}">@${escape(f.source.split('/')[1])}’s ${f.source.includes('/list/') ? 'list' : 'diary'}</a>`}</p>
       </div>
     </div>
   </section>`;
@@ -91,6 +95,7 @@ function page(films) {
       <p>Good films <span id="duration">under ${defaultLimit} minutes</span>.</p>
     </div>
     <nav>
+      <a href="runtimes.html" title="Are films getting longer?">${icon('trend')}<span>Runtime trends</span></a>
       <button popovertarget="about">${icon('info')}<span>About</span></button>
       <button class="action" id="surprise" hidden>${icon('shuffle')}<span>Surprise me</span></button>
     </nav>
@@ -117,7 +122,7 @@ function page(films) {
     ${close('about')}
     <h2 id="about-title">About A Tight Ninety</h2>
     <p>We start with films under ${defaultLimit} minutes. You can adjust the runtime filter in 10-minute steps from 90 to ${maxMinutes} minutes.</p>
-    <p>We look through the diaries and lists of ${members.length} Letterboxd members. To join the catalogue, a film needs an average of at least ${minimumRating} out of 5 from ${minimumVotes} or more ratings.</p>
+    <p>We look through the diaries and lists of ${members.length} Letterboxd members and the <a href="https://www.boxofficemojo.com/year/">annual US and Canadian box office top 10</a>. Films need an average of at least ${minimumRating} out of 5 from ${minimumVotes} or more ratings on Letterboxd.</p>
     <p>We use the first theatrical release anywhere in the world, including limited runs. If Letterboxd lists no theatrical date, we use the first digital release. Festival premieres don’t count.</p>
     <h3>On Letterboxd</h3>
     <div class="members">${members.map(user => `<a href="${lb}/${user}/">@${user}</a>`).join(' ')}</div>
@@ -136,4 +141,5 @@ for (const [name, pkg, weight] of [['anton', '@fontsource', '400'], ['dm-sans', 
   await copyFile(`${dir}/LICENSE`, `dist/${name}-license.txt`);
 }
 await writeFile('dist/index.html', page(films));
-console.log(`Built ${films.length} Letterboxd picks`);
+await writeFile('dist/runtimes.html', runtimes);
+console.log(`Built ${films.length} films`);

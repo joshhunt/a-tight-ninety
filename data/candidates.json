@@ -106,10 +106,10 @@
 ["hershey",{"source":"/davidehrlich/film/hershey/","added":1797460508459,"next":1800051407141}],
 ["the-rivals-of-amziah-king",{"source":"/davidehrlich/film/the-rivals-of-amziah-king/","added":1797460508459,"next":1800051407141}],
 ["artificial-2026",{"source":"/flophousecat/film/artificial-2026/","added":1797460508459,"next":1800051407141}],
-["rose-2026",{"source":"/grifflightning/film/rose-2026/","added":1797460508459,"next":1798065308459}],
-["the-debut-2026",{"source":"/grifflightning/film/the-debut-2026/","added":1797460508459,"next":1800051407141}],
+["rose-2026",{"source":"/davidehrlich/film/rose-2026/","added":1797460508459,"next":1798065308459}],
+["the-debut-2026",{"source":"/davidehrlich/film/the-debut-2026/","added":1797460508459,"next":1800051407141}],
 ["remake-2025",{"source":"/colonelmortimer/film/remake-2025/","added":1797460508459,"next":1800051407141}],
-["mouse-2026",{"source":"/grifflightning/film/mouse-2026/","added":1797460508459,"next":1800051407141}],
+["mouse-2026",{"source":"/davidehrlich/film/mouse-2026/","added":1797460508459,"next":1800051407141}],
 ["tony-2026",{"source":"/flophousecat/film/tony-2026/","added":1797460508459,"next":1800051407141}],
 ["paper-tiger-2026",{"source":"/flophousecat/film/paper-tiger-2026/1/","added":1797460508459,"next":1800051407141}],
 ["ghost-in-the-cell",{"source":"/flophousecat/film/ghost-in-the-cell/","added":1797460508459,"next":1800051407141}],
@@ -333,6 +333,10 @@
 ["jane-austens-period-drama",{"source":"/tvaziri/list/2025-oscar-all/","added":1797469527794,"next":1800061527794}],
 ["the-singers-2025",{"source":"/tvaziri/list/2025-oscar-all/","added":1797469527794,"next":1800061527794}],
 ["two-people-exchanging-saliva",{"source":"/tvaziri/list/2025-oscar-all/","added":1797469527794,"next":1800061527794}],
-["the-sensational-cat-man-2026",{"source":"/grifflightning/film/the-sensational-cat-man-2026/","added":1797512780747,"next":1800104780747}],
-["knight-and-the-snail",{"source":"/grifflightning/film/knight-and-the-snail/","added":1797512780747,"next":1800104780747}]
+["a-minecraft-movie",{"boxOfficeYear":2025,"added":1797510316168,"next":1798115116168}],
+["lilo-stitch-2025",{"boxOfficeYear":2025,"added":1797510316168,"next":1798115116168}],
+["wicked-for-good",{"boxOfficeYear":2025,"added":1797510316168,"next":1800102316168}],
+["how-to-train-your-dragon-2025",{"boxOfficeYear":2025,"added":1797510316168,"next":1800102316168}],
+["the-super-mario-galaxy-movie",{"boxOfficeYear":2026,"added":1797510316168,"next":1798115116168}],
+["michael-2026",{"boxOfficeYear":2026,"added":1797510316168,"next":1800102316168}]
 ]

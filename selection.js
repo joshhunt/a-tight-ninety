@@ -1,7 +1,6 @@
 export const members = [
-  'davidehrlich', 'grifflightning', 'flophousecat', 'dankmccoy',
-  'colonelmortimer', 'davidlsims', '_joshhunt',
-  'demiadejuyigbe', 'jbouie', 'tvaziri',
+  'davidehrlich', 'flophousecat', 'dankmccoy',
+  'colonelmortimer', 'davidlsims', '_joshhunt', 'tvaziri',
 ];
 export const defaultLimit = 100;
 export const maxMinutes = 120;
@@ -14,7 +13,7 @@ export function isRecent(film, today) {
   return age >= 0 && age < 730 * day;
 }
 
-export function eligible(film, today) {
-  return isRecent(film, today) && film.minutes >= 60 && film.minutes < maxMinutes &&
+export function eligible(film) {
+  return film.minutes >= 60 && film.minutes < maxMinutes &&
     film.rating >= minimumRating && film.votes >= minimumVotes;
 }

@@ -1,0 +1,52 @@
+[
+  {
+    "start": 1976,
+    "films": 12116,
+    "median": 92
+  },
+  {
+    "start": 1981,
+    "films": 12807,
+    "median": 92
+  },
+  {
+    "start": 1986,
+    "films": 13957,
+    "median": 93
+  },
+  {
+    "start": 1991,
+    "films": 12651,
+    "median": 94
+  },
+  {
+    "start": 1996,
+    "films": 13765,
+    "median": 95
+  },
+  {
+    "start": 2001,
+    "films": 17920,
+    "median": 95
+  },
+  {
+    "start": 2006,
+    "films": 27405,
+    "median": 93
+  },
+  {
+    "start": 2011,
+    "films": 39323,
+    "median": 92
+  },
+  {
+    "start": 2016,
+    "films": 46673,
+    "median": 94
+  },
+  {
+    "start": 2021,
+    "films": 52610,
+    "median": 96
+  }
+]

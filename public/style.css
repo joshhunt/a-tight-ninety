@@ -47,7 +47,8 @@ h1 {
 }
 .brand p { margin-top: 8px; color: var(--secondary); font-size: 17px; letter-spacing: -.015em; }
 nav { gap: 32px; font-weight: 600; }
-nav [popovertarget="about"] svg { display: none; }
+nav a { text-decoration: none; }
+nav a svg, nav [popovertarget="about"] svg { display: none; }
 .action {
   width: fit-content;
   gap: 10px;
@@ -198,9 +199,9 @@ h3, [popover] p, [popover] .action { margin-top: 18px; }
   .detail { display: block; }
   .detail .poster { width: 120px; margin-bottom: 18px; }
 }
-@media (max-width: 560px) {
-  nav { gap: 4px; }
-  nav button {
+@media (max-width: 780px) {
+  nav { gap: 0; }
+  nav button, nav a {
     display: grid;
     place-items: center;
     width: 44px;
@@ -208,8 +209,13 @@ h3, [popover] p, [popover] .action { margin-top: 18px; }
     border-radius: 50%;
   }
   nav .action { width: 44px; padding: 0; justify-content: center; }
-  nav [popovertarget="about"] svg { display: block; width: 23px; height: 23px; stroke-width: 1.8; }
-  nav button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  nav a svg, nav [popovertarget="about"] svg { display: block; width: 23px; height: 23px; stroke-width: 1.8; }
+  nav span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+@media (max-width: 420px) {
+  h1 { font-size: 9vw; }
+  .brand p { font-size: 3.1vw; }
+  nav button, nav a, nav .action { width: 39px; height: 39px; }
 }
 @media (max-width: 380px) {
   .caption .minutes svg { display: none; }
@@ -217,7 +223,7 @@ h3, [popover] p, [popover] .action { margin-top: 18px; }
 }
 @media (max-width: 350px) {
   body { width: calc(100% - 24px); }
-  .brand p { font-size: 12px; }
+  .brand p { font-size: 3.3vw; }
   .caption .stats { gap: 4px; }
   .year ul { column-gap: 12px; }
 }
