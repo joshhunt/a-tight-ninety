@@ -5,7 +5,7 @@
     "release": "2025-01-01",
     "minutes": 99,
     "rating": 3.67,
-    "votes": 37400,
+    "votes": 37481,
     "genres": [
       "Comedy",
       "Drama"
@@ -21,7 +21,7 @@
     "release": "2025-11-07",
     "minutes": 76,
     "rating": 3.43,
-    "votes": 23442,
+    "votes": 23518,
     "genres": [
       "Drama",
       "History"
@@ -37,7 +37,7 @@
     "release": "2025-10-03",
     "minutes": 99,
     "rating": 3.51,
-    "votes": 64122,
+    "votes": 64354,
     "genres": [
       "Drama"
     ],
@@ -52,7 +52,7 @@
     "release": "2025-08-29",
     "minutes": 93,
     "rating": 3.52,
-    "votes": 8277,
+    "votes": 8317,
     "genres": [
       "Comedy"
     ],
@@ -67,7 +67,7 @@
     "release": "2025-07-30",
     "minutes": 85,
     "rating": 3.26,
-    "votes": 673449,
+    "votes": 675486,
     "genres": [
       "Action",
       "Comedy",
@@ -84,7 +84,7 @@
     "release": "2025-03-12",
     "minutes": 94,
     "rating": 3.41,
-    "votes": 411890,
+    "votes": 413086,
     "genres": [
       "Thriller",
       "Mystery"
@@ -100,7 +100,7 @@
     "release": "2025-01-16",
     "minutes": 97,
     "rating": 3.43,
-    "votes": 428210,
+    "votes": 429940,
     "genres": [
       "Comedy"
     ],
@@ -115,7 +115,7 @@
     "release": "2025-04-09",
     "minutes": 95,
     "rating": 3.53,
-    "votes": 610647,
+    "votes": 613000,
     "genres": [
       "Action",
       "War"
@@ -131,7 +131,7 @@
     "release": "2025-06-20",
     "minutes": 96,
     "rating": 3.52,
-    "votes": 2017576,
+    "votes": 2026969,
     "genres": [
       "Fantasy",
       "Comedy",
@@ -149,7 +149,7 @@
     "release": "2025-08-29",
     "minutes": 91,
     "rating": 3.53,
-    "votes": 5111,
+    "votes": 5123,
     "genres": [
       "Drama"
     ],
@@ -163,8 +163,8 @@
     "title": "Stiller & Meara: Nothing Is Lost",
     "release": "2025-10-17",
     "minutes": 98,
-    "rating": 3.57,
-    "votes": 4546,
+    "rating": 3.58,
+    "votes": 4555,
     "genres": [
       "Documentary"
     ],
@@ -179,7 +179,7 @@
     "release": "2025-01-22",
     "minutes": 97,
     "rating": 3.38,
-    "votes": 1765146,
+    "votes": 1772463,
     "genres": [
       "Thriller",
       "Science Fiction",
@@ -195,8 +195,8 @@
     "title": "American Theater",
     "release": "2026-11-12",
     "minutes": 83,
-    "rating": 3.59,
-    "votes": 647,
+    "rating": 3.58,
+    "votes": 692,
     "genres": [
       "Documentary"
     ],
@@ -211,7 +211,7 @@
     "release": "2026-03-21",
     "minutes": 91,
     "rating": 3.94,
-    "votes": 73539,
+    "votes": 75939,
     "genres": [
       "Drama"
     ],
@@ -226,7 +226,7 @@
     "release": "2026-06-19",
     "minutes": 82,
     "rating": 3.65,
-    "votes": 82807,
+    "votes": 89091,
     "genres": [
       "Drama",
       "History"
@@ -242,7 +242,7 @@
     "release": "2026-08-14",
     "minutes": 90,
     "rating": 4.21,
-    "votes": 5053,
+    "votes": 5220,
     "genres": [
       "War",
       "Documentary"
@@ -257,8 +257,8 @@
     "title": "Time and Water",
     "release": "2026-05-29",
     "minutes": 93,
-    "rating": 3.73,
-    "votes": 3921,
+    "rating": 3.74,
+    "votes": 3974,
     "genres": [
       "Documentary"
     ],
@@ -273,7 +273,7 @@
     "release": "2026-09-10",
     "minutes": 87,
     "rating": 3.48,
-    "votes": 887,
+    "votes": 902,
     "genres": [
       "Documentary"
     ],
@@ -288,7 +288,7 @@
     "release": "2026-09-18",
     "minutes": 84,
     "rating": 3.53,
-    "votes": 10855,
+    "votes": 11211,
     "genres": [
       "Comedy"
     ],
@@ -303,7 +303,7 @@
     "release": "2025-09-19",
     "minutes": 97,
     "rating": 3.61,
-    "votes": 38184,
+    "votes": 38326,
     "genres": [
       "Crime",
       "Documentary"
@@ -319,7 +319,7 @@
     "release": "2026-04-17",
     "minutes": 71,
     "rating": 3.35,
-    "votes": 46649,
+    "votes": 47067,
     "genres": [
       "Drama",
       "Comedy"
@@ -335,7 +335,7 @@
     "release": "2025-09-19",
     "minutes": 93,
     "rating": 4.16,
-    "votes": 46137,
+    "votes": 46628,
     "genres": [
       "Drama"
     ],
@@ -349,8 +349,8 @@
     "title": "Eleanor the Great",
     "release": "2025-09-04",
     "minutes": 98,
-    "rating": 3.39,
-    "votes": 37711,
+    "rating": 3.4,
+    "votes": 37815,
     "genres": [
       "Drama"
     ],
@@ -365,7 +365,7 @@
     "release": "2025-10-10",
     "minutes": 97,
     "rating": 3.68,
-    "votes": 227458,
+    "votes": 228040,
     "genres": [
       "Documentary",
       "Crime"
@@ -381,7 +381,7 @@
     "release": "2025-11-14",
     "minutes": 96,
     "rating": 3.62,
-    "votes": 25216,
+    "votes": 25288,
     "genres": [
       "Drama"
     ],
@@ -396,7 +396,7 @@
     "release": "2026-02-06",
     "minutes": 88,
     "rating": 3.88,
-    "votes": 4910,
+    "votes": 4954,
     "genres": [
       "Documentary"
     ],
@@ -411,7 +411,7 @@
     "release": "2025-09-12",
     "minutes": 87,
     "rating": 3.55,
-    "votes": 2105,
+    "votes": 2111,
     "genres": [
       "Drama"
     ],
@@ -426,7 +426,7 @@
     "release": "2025-10-17",
     "minutes": 99,
     "rating": 3.31,
-    "votes": 13776,
+    "votes": 13832,
     "genres": [
       "Drama"
     ],
@@ -441,7 +441,7 @@
     "release": "2026-09-25",
     "minutes": 77,
     "rating": 4.55,
-    "votes": 85887,
+    "votes": 92254,
     "genres": [
       "Documentary"
     ],
@@ -456,7 +456,7 @@
     "release": "2026-09-16",
     "minutes": 94,
     "rating": 3.72,
-    "votes": 2185112,
+    "votes": 2247559,
     "genres": [
       "Horror",
       "Adventure",
@@ -472,8 +472,8 @@
     "title": "The Only Living Pickpocket in New York",
     "release": "2026-10-16",
     "minutes": 89,
-    "rating": 3.45,
-    "votes": 57744,
+    "rating": 3.48,
+    "votes": 77274,
     "genres": [
       "Thriller",
       "Crime",
@@ -488,9 +488,9 @@
     "slug": "the-napa-boys",
     "title": "The Napa Boys",
     "release": "2026-02-27",
-    "minutes": 93,
+    "minutes": 92,
     "rating": 3.26,
-    "votes": 7083,
+    "votes": 7178,
     "genres": [
       "Comedy"
     ],
@@ -505,7 +505,7 @@
     "release": "2026-08-21",
     "minutes": 89,
     "rating": 3.27,
-    "votes": 112750,
+    "votes": 113982,
     "genres": [
       "Mystery",
       "Horror"
@@ -521,7 +521,7 @@
     "release": "2026-10-23",
     "minutes": 86,
     "rating": 3.98,
-    "votes": 9032,
+    "votes": 9557,
     "genres": [
       "Documentary"
     ],
@@ -536,7 +536,7 @@
     "release": "2025-10-22",
     "minutes": 89,
     "rating": 3.89,
-    "votes": 149458,
+    "votes": 150276,
     "genres": [
       "Adventure",
       "Animation",
@@ -554,7 +554,7 @@
     "release": "2025-06-25",
     "minutes": 87,
     "rating": 3.6,
-    "votes": 25870,
+    "votes": 25942,
     "genres": [
       "Thriller",
       "Action",
@@ -571,11 +571,9 @@
     "release": "2026-04-17",
     "minutes": 94,
     "rating": 3.86,
-    "votes": 43697,
+    "votes": 46292,
     "genres": [
-      "Drama",
-      "History",
-      "War"
+      "Drama"
     ],
     "director": "Markus Schleinzer",
     "synopsis": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers' suspicions about his identity grow and they force a reckoning.",
@@ -587,8 +585,8 @@
     "title": "In Waves",
     "release": "2026-07-01",
     "minutes": 91,
-    "rating": 3.78,
-    "votes": 31210,
+    "rating": 3.79,
+    "votes": 33838,
     "genres": [
       "Drama",
       "Animation",
@@ -604,8 +602,8 @@
     "title": "The Friend's House is Here",
     "release": "2026-12-04",
     "minutes": 97,
-    "rating": 3.64,
-    "votes": 1245,
+    "rating": 3.66,
+    "votes": 1365,
     "genres": [
       "Drama"
     ],
@@ -620,7 +618,7 @@
     "release": "2025-06-25",
     "minutes": 77,
     "rating": 4.13,
-    "votes": 95786,
+    "votes": 96336,
     "genres": [
       "Family",
       "Animation",
@@ -637,7 +635,7 @@
     "release": "2025-08-27",
     "minutes": 86,
     "rating": 3.49,
-    "votes": 25462,
+    "votes": 25679,
     "genres": [
       "Mystery",
       "Drama"
@@ -653,7 +651,7 @@
     "release": "2025-09-19",
     "minutes": 90,
     "rating": 3.36,
-    "votes": 1485,
+    "votes": 1486,
     "genres": [
       "Documentary"
     ],
@@ -668,7 +666,7 @@
     "release": "2026-04-24",
     "minutes": 93,
     "rating": 3.35,
-    "votes": 28005,
+    "votes": 28538,
     "genres": [
       "Comedy",
       "Horror"
@@ -683,8 +681,8 @@
     "title": "Mr. Nobody Against Putin",
     "release": "2025-06-06",
     "minutes": 90,
-    "rating": 3.69,
-    "votes": 48910,
+    "rating": 3.7,
+    "votes": 49169,
     "genres": [
       "Documentary"
     ],
@@ -699,7 +697,7 @@
     "release": "2025-06-18",
     "minutes": 98,
     "rating": 3.3,
-    "votes": 323706,
+    "votes": 324804,
     "genres": [
       "Comedy",
       "Science Fiction",
@@ -717,8 +715,8 @@
     "title": "The Voice of Hind Rajab",
     "release": "2025-09-10",
     "minutes": 89,
-    "rating": 4.41,
-    "votes": 137047,
+    "rating": 4.42,
+    "votes": 137853,
     "genres": [
       "Drama"
     ],
@@ -10617,5 +10615,20 @@
     "synopsis": "Long-lost footage from Elvis Presley's legendary Las Vegas residency in the 1970s woven together with rare 16mm footage from Elvis on Tour, and 8mm from the Graceland archive, plus recordings of Elvis telling \"his side of the story\" rediscovered during Baz Luhrmann's research for his 2022 film, Elvis.",
     "image": "https://a.ltrbxd.com/resized/film-poster/1/3/2/2/5/8/3/1322583-epic-elvis-presley-in-concert-0-600-0-900-crop.jpg?v=99de3d392c",
     "source": "/tvaziri/film/epic-elvis-presley-in-concert/"
+  },
+  {
+    "slug": "boorman-and-the-devil",
+    "title": "Boorman and the Devil",
+    "release": "2026-08-28",
+    "minutes": 112,
+    "rating": 3.77,
+    "votes": 4822,
+    "genres": [
+      "Documentary"
+    ],
+    "director": "David Kittredge",
+    "synopsis": "Featuring commentary from surviving participants, as well as other filmmakers and critics, this documentary chronicles the career of director John Boorman and the tumultuous production of his film Exorcist II: The Heretic, exploring its critical and commercial failure, how it changed the industry, and the importance of risk-taking in art.",
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/3/9/3/0/7/0/1393070-boorman-and-the-devil-0-600-0-900-crop.jpg?v=a903dc91da",
+    "source": "/davidlsims/film/boorman-and-the-devil/"
   }
 ]
